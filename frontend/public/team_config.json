@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "description": "Editable team configuration: colors, logos, seeds, and player name overrides.",
+    "order": ["top", "jung", "mid", "adc", "sup"]
+  },
+  "blue": {
+    "color": "#3B82F6",
+    "logo": "/image/dcn_logo.png",
+    "seed": "DCN-001",
+    "players": [
+      "TopPlayer",
+      "JungPlayer",
+      "MidPlayer",
+      "ADCPlayer",
+      "SupPlayer"
+    ]
+  },
+  "red": {
+    "color": "#EF4444",
+    "logo": "/image/chanh_logo.png",
+    "seed": "CH-001",
+    "players": [
+      "TopPlayerR",
+      "JungPlayerR",
+      "MidPlayerR",
+      "ADCPlayerR",
+      "SupPlayerR"
+    ]
+  }
+}

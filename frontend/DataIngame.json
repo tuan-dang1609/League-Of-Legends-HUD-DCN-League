@@ -1,0 +1,5479 @@
+{
+  "type": "ingame-state-update",
+  "state": {
+    "gameTime": 514.7114,
+    "isTestingEnvironment": null,
+    "gameVersion": "15.22.724.5161",
+    "patch": "15.3.6",
+    "gameStatus": 3,
+    "scoreboard": {
+      "teams": [
+        {
+          "teamName": "s",
+          "teamTag": "s",
+          "teamIconUrl": "",
+          "seriesScore": {
+            "wins": 0,
+            "losses": 3
+          },
+          "totalScore": {
+            "wins": 0,
+            "losses": 0
+          },
+          "infoText": "",
+          "gold": 13663.507,
+          "kills": 4,
+          "towers": 0,
+          "grubs": 1,
+          "dragons": ["air"],
+          "atakhan": null,
+          "baronPowerPlay": null,
+          "dragonPowerPlay": null,
+          "featsOfStrength": {
+            "claimed": false,
+            "objective": {
+              "type": "Objective",
+              "maxStacks": 3,
+              "currentStacks": 1,
+              "isCompleted": false
+            },
+            "kill": {
+              "type": "Kill",
+              "maxStacks": 3,
+              "currentStacks": 0,
+              "isCompleted": false
+            },
+            "tower": {
+              "type": "Tower",
+              "maxStacks": 1,
+              "currentStacks": 0,
+              "isCompleted": false
+            }
+          }
+        },
+        {
+          "teamName": "a",
+          "teamTag": "a",
+          "teamIconUrl": "",
+          "seriesScore": {
+            "wins": 0,
+            "losses": 3
+          },
+          "totalScore": {
+            "wins": 0,
+            "losses": 0
+          },
+          "infoText": "",
+          "gold": 17468.594,
+          "kills": 14,
+          "towers": 0,
+          "grubs": 0,
+          "dragons": [],
+          "atakhan": null,
+          "baronPowerPlay": null,
+          "dragonPowerPlay": null,
+          "featsOfStrength": {
+            "claimed": false,
+            "objective": {
+              "type": "Objective",
+              "maxStacks": 3,
+              "currentStacks": 0,
+              "isCompleted": false
+            },
+            "kill": {
+              "type": "Kill",
+              "maxStacks": 3,
+              "currentStacks": 3,
+              "isCompleted": true
+            },
+            "tower": {
+              "type": "Tower",
+              "maxStacks": 1,
+              "currentStacks": 0,
+              "isCompleted": false
+            }
+          }
+        }
+      ],
+      "gameTime": 514.7114,
+      "bestOf": 3
+    },
+    "tabs": [
+      {
+        "id": 1,
+        "players": [
+          {
+            "id": "00000000-0000-0000-0000-000000000000",
+            "playerName": "ZinC1012",
+            "playerHashtag": "4713",
+            "championAssets": {
+              "id": 516,
+              "alias": "Ornn",
+              "name": "Ornn",
+              "splashCenteredImg": "cache/game/15.22/champion/Ornn/splashCentered.jpg",
+              "splashImg": "cache/game/15.22/champion/Ornn/splash.jpg",
+              "loadingImg": "cache/game/15.22/champion/Ornn/loading.png",
+              "squareImg": "cache/game/15.22/champion/Ornn/square.png",
+              "tileImg": "cache/game/15.22/champion/Ornn/tile.png"
+            },
+            "abilities": [
+              {
+                "identifier": "OrnnQ",
+                "displayName": "OrnnQ",
+                "slot": "Q",
+                "totalCooldown": 8.5,
+                "cooldown": 0.9164429,
+                "level": 2,
+                "charges": 0,
+                "assets": {
+                  "spellName": "OrnnQ",
+                  "iconAsset": "cache/game/15.22/champion/Ornn/abilities/ornnq.png",
+                  "iconName": "ornnq.png"
+                }
+              },
+              {
+                "identifier": "OrnnW",
+                "displayName": "OrnnW",
+                "slot": "W",
+                "totalCooldown": 11,
+                "cooldown": 0,
+                "level": 3,
+                "charges": 0,
+                "assets": {
+                  "spellName": "OrnnW",
+                  "iconAsset": "cache/game/15.22/champion/Ornn/abilities/ornnw.png",
+                  "iconName": "ornnw.png"
+                }
+              },
+              {
+                "identifier": "OrnnE",
+                "displayName": "OrnnE",
+                "slot": "E",
+                "totalCooldown": 14,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "OrnnE",
+                  "iconAsset": "cache/game/15.22/champion/Ornn/abilities/ornne.png",
+                  "iconName": "ornne.png"
+                }
+              },
+              {
+                "identifier": "OrnnR",
+                "displayName": "OrnnR",
+                "slot": "R",
+                "totalCooldown": 115.84662,
+                "cooldown": 22.338501,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "OrnnR",
+                  "iconAsset": "cache/game/15.22/champion/Ornn/abilities/ornnr1.png",
+                  "iconName": "ornnr1.png"
+                }
+              },
+              {
+                "identifier": "SummonerTeleport",
+                "displayName": "SummonerTeleport",
+                "slot": "D",
+                "totalCooldown": 94.20636,
+                "cooldown": 0.6982422,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Teleport",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_teleport_new.png",
+                  "iconName": "summoner_teleport_new.png"
+                }
+              },
+              {
+                "identifier": "SummonerFlash",
+                "displayName": "SummonerFlash",
+                "slot": "F",
+                "totalCooldown": 46.024963,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Flash",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_flash.png",
+                  "iconName": "summoner_flash.png"
+                }
+              }
+            ],
+            "perks": [
+              {
+                "id": 8437,
+                "name": "Grasp of the Undying",
+                "iconPath": "cache/game/15.22/perk/8437.png"
+              },
+              {
+                "id": 8446,
+                "name": "Demolish",
+                "iconPath": "cache/game/15.22/perk/8446.png"
+              },
+              {
+                "id": 8473,
+                "name": "Bone Plating",
+                "iconPath": "cache/game/15.22/perk/8473.png"
+              },
+              {
+                "id": 8451,
+                "name": "Overgrowth",
+                "iconPath": "cache/game/15.22/perk/8451.png"
+              },
+              {
+                "id": 8345,
+                "name": "Biscuit Delivery",
+                "iconPath": "cache/game/15.22/perk/8345.png"
+              },
+              {
+                "id": 8304,
+                "name": "Magical Footwear",
+                "iconPath": "cache/game/15.22/perk/8304.png"
+              },
+              {
+                "id": 5005,
+                "name": "Attack Speed",
+                "iconPath": "cache/game/15.22/perk/5005.png"
+              },
+              {
+                "id": 5001,
+                "name": "Health Scaling",
+                "iconPath": "cache/game/15.22/perk/5001.png"
+              },
+              {
+                "id": 5001,
+                "name": "Health Scaling",
+                "iconPath": "cache/game/15.22/perk/5001.png"
+              }
+            ],
+            "health": {
+              "current": 1776.7025,
+              "max": 1828.3049,
+              "shield": 0,
+              "physicalShield": 0,
+              "magicalShield": 0
+            },
+            "resource": {
+              "type": "mana",
+              "current": 351.27966,
+              "max": 655.92505
+            },
+            "stacksData": null,
+            "hasBaron": false,
+            "hasElder": false,
+            "level": 7,
+            "experience": {
+              "previousLevel": 3180,
+              "current": 3716.7239,
+              "nextLevel": 4060
+            },
+            "timeToRespawn": 0
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000000",
+            "playerName": "1012888888999999",
+            "playerHashtag": "12999",
+            "championAssets": {
+              "id": 517,
+              "alias": "Sylas",
+              "name": "Sylas",
+              "splashCenteredImg": "cache/game/15.22/champion/Sylas/splashCentered.jpg",
+              "splashImg": "cache/game/15.22/champion/Sylas/splash.jpg",
+              "loadingImg": "cache/game/15.22/champion/Sylas/loading.png",
+              "squareImg": "cache/game/15.22/champion/Sylas/square.png",
+              "tileImg": "cache/game/15.22/champion/Sylas/tile.png"
+            },
+            "abilities": [
+              {
+                "identifier": "SylasQ",
+                "displayName": "SylasQ",
+                "slot": "Q",
+                "totalCooldown": 8.695652,
+                "cooldown": 3.3898926,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "SylasQ",
+                  "iconAsset": "cache/game/15.22/champion/Sylas/abilities/sylasq.png",
+                  "iconName": "sylasq.png"
+                }
+              },
+              {
+                "identifier": "SylasW",
+                "displayName": "SylasW",
+                "slot": "W",
+                "totalCooldown": 7.826087,
+                "cooldown": 0.4467163,
+                "level": 3,
+                "charges": 0,
+                "assets": {
+                  "spellName": "SylasW",
+                  "iconAsset": "cache/game/15.22/champion/Sylas/abilities/sylasw.png",
+                  "iconName": "sylasw.png"
+                }
+              },
+              {
+                "identifier": "SylasE",
+                "displayName": "SylasE",
+                "slot": "E",
+                "totalCooldown": 10.402645,
+                "cooldown": 6.6709595,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "SylasE",
+                  "iconAsset": "cache/game/15.22/champion/Sylas/abilities/sylase.png",
+                  "iconName": "sylase.png"
+                }
+              },
+              {
+                "identifier": "SylasR",
+                "displayName": "SylasR",
+                "slot": "R",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "SylasR",
+                  "iconAsset": "cache/game/15.22/champion/Sylas/abilities/sylasr.png",
+                  "iconName": "sylasr.png"
+                }
+              },
+              {
+                "identifier": "SummonerFlash",
+                "displayName": "SummonerFlash",
+                "slot": "D",
+                "totalCooldown": 72.76715,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Flash",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_flash.png",
+                  "iconName": "summoner_flash.png"
+                }
+              },
+              {
+                "identifier": "SummonerSmite",
+                "displayName": "SummonerSmite",
+                "slot": "F",
+                "totalCooldown": 15,
+                "cooldown": 8.086426,
+                "level": 1,
+                "charges": 1,
+                "assets": {
+                  "spellName": "Smite",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_smite.png",
+                  "iconName": "summoner_smite.png"
+                }
+              }
+            ],
+            "perks": [
+              {
+                "id": 8128,
+                "name": "Dark Harvest",
+                "iconPath": "cache/game/15.22/perk/8128.png"
+              },
+              {
+                "id": 8143,
+                "name": "Sudden Impact",
+                "iconPath": "cache/game/15.22/perk/8143.png"
+              },
+              {
+                "id": 8140,
+                "name": "Grisly Mementos",
+                "iconPath": "cache/game/15.22/perk/8140.png"
+              },
+              {
+                "id": 8135,
+                "name": "Treasure Hunter",
+                "iconPath": "cache/game/15.22/perk/8135.png"
+              },
+              {
+                "id": 8347,
+                "name": "Cosmic Insight",
+                "iconPath": "cache/game/15.22/perk/8347.png"
+              },
+              {
+                "id": 8304,
+                "name": "Magical Footwear",
+                "iconPath": "cache/game/15.22/perk/8304.png"
+              },
+              {
+                "id": 5008,
+                "name": "Adaptive Force",
+                "iconPath": "cache/game/15.22/perk/5008.png"
+              },
+              {
+                "id": 5008,
+                "name": "Adaptive Force",
+                "iconPath": "cache/game/15.22/perk/5008.png"
+              },
+              {
+                "id": 5001,
+                "name": "Health Scaling",
+                "iconPath": "cache/game/15.22/perk/5001.png"
+              }
+            ],
+            "health": {
+              "current": 692.422,
+              "max": 1141.9,
+              "shield": 0,
+              "physicalShield": 0,
+              "magicalShield": 0
+            },
+            "resource": {
+              "type": "mana",
+              "current": 533.6707,
+              "max": 676.5
+            },
+            "stacksData": null,
+            "hasBaron": false,
+            "hasElder": false,
+            "level": 6,
+            "experience": {
+              "previousLevel": 2400,
+              "current": 2571.5996,
+              "nextLevel": 3180
+            },
+            "timeToRespawn": 0
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000000",
+            "playerName": "TrùmCuối",
+            "playerHashtag": "6504",
+            "championAssets": {
+              "id": 157,
+              "alias": "Yasuo",
+              "name": "Yasuo",
+              "splashCenteredImg": "cache/game/15.22/champion/Yasuo/splashCentered.jpg",
+              "splashImg": "cache/game/15.22/champion/Yasuo/splash.jpg",
+              "loadingImg": "cache/game/15.22/champion/Yasuo/loading.png",
+              "squareImg": "cache/game/15.22/champion/Yasuo/square.png",
+              "tileImg": "cache/game/15.22/champion/Yasuo/tile.png"
+            },
+            "abilities": [
+              {
+                "identifier": "YasuoQ1Wrapper",
+                "displayName": "YasuoQ1Wrapper",
+                "slot": "Q",
+                "totalCooldown": 2.0324402,
+                "cooldown": 0,
+                "level": 4,
+                "charges": 0,
+                "assets": {
+                  "spellName": "YasuoQ1Wrapper",
+                  "iconAsset": "cache/game/15.22/champion/Yasuo/abilities/yasuo_q1.png",
+                  "iconName": "yasuo_q1.png"
+                }
+              },
+              {
+                "identifier": "YasuoW",
+                "displayName": "YasuoW",
+                "slot": "W",
+                "totalCooldown": 25,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "YasuoW",
+                  "iconAsset": "cache/game/15.22/champion/Yasuo/abilities/yasuo_w.png",
+                  "iconName": "yasuo_w.png"
+                }
+              },
+              {
+                "identifier": "YasuoE",
+                "displayName": "YasuoE",
+                "slot": "E",
+                "totalCooldown": 0.5,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "YasuoE",
+                  "iconAsset": "cache/game/15.22/champion/Yasuo/abilities/yasuo_e.png",
+                  "iconName": "yasuo_e.png"
+                }
+              },
+              {
+                "identifier": "YasuoR",
+                "displayName": "YasuoR",
+                "slot": "R",
+                "totalCooldown": 39.82492,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "YasuoR",
+                  "iconAsset": "cache/game/15.22/champion/Yasuo/abilities/yasuo_r.png",
+                  "iconName": "yasuo_r.png"
+                }
+              },
+              {
+                "identifier": "SummonerFlash",
+                "displayName": "SummonerFlash",
+                "slot": "D",
+                "totalCooldown": 135.56464,
+                "cooldown": 42.05652,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Flash",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_flash.png",
+                  "iconName": "summoner_flash.png"
+                }
+              },
+              {
+                "identifier": "SummonerDot",
+                "displayName": "SummonerDot",
+                "slot": "F",
+                "totalCooldown": 150.2591,
+                "cooldown": 56.750977,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Ignite",
+                  "iconAsset": "cache/game/15.22/summoner/summonerignite.png",
+                  "iconName": "summonerignite.png"
+                }
+              }
+            ],
+            "perks": [
+              {
+                "id": 8021,
+                "name": "Fleet Footwork",
+                "iconPath": "cache/game/15.22/perk/8021.png"
+              },
+              {
+                "id": 9101,
+                "name": "Absorb Life",
+                "iconPath": "cache/game/15.22/perk/9101.png"
+              },
+              {
+                "id": 9104,
+                "name": "Legend: Alacrity",
+                "iconPath": "cache/game/15.22/perk/9104.png"
+              },
+              {
+                "id": 8299,
+                "name": "Last Stand",
+                "iconPath": "cache/game/15.22/perk/8299.png"
+              },
+              {
+                "id": 8451,
+                "name": "Overgrowth",
+                "iconPath": "cache/game/15.22/perk/8451.png"
+              },
+              {
+                "id": 8444,
+                "name": "Second Wind",
+                "iconPath": "cache/game/15.22/perk/8444.png"
+              },
+              {
+                "id": 5005,
+                "name": "Attack Speed",
+                "iconPath": "cache/game/15.22/perk/5005.png"
+              },
+              {
+                "id": 5008,
+                "name": "Adaptive Force",
+                "iconPath": "cache/game/15.22/perk/5008.png"
+              },
+              {
+                "id": 5001,
+                "name": "Health Scaling",
+                "iconPath": "cache/game/15.22/perk/5001.png"
+              }
+            ],
+            "health": {
+              "current": 1299.95,
+              "max": 1299.95,
+              "shield": 0,
+              "physicalShield": 0,
+              "magicalShield": 0
+            },
+            "resource": {
+              "type": "wind",
+              "current": 260.375,
+              "max": 260.375
+            },
+            "stacksData": null,
+            "hasBaron": false,
+            "hasElder": false,
+            "level": 7,
+            "experience": {
+              "previousLevel": 3180,
+              "current": 3632.6487,
+              "nextLevel": 4060
+            },
+            "timeToRespawn": 0
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000000",
+            "playerName": "Mỳ Kaisa Tế",
+            "playerHashtag": "1010",
+            "championAssets": {
+              "id": 804,
+              "alias": "Yunara",
+              "name": "Yunara",
+              "splashCenteredImg": "cache/game/15.22/champion/Yunara/splashCentered.jpg",
+              "splashImg": "cache/game/15.22/champion/Yunara/splash.jpg",
+              "loadingImg": "cache/game/15.22/champion/Yunara/loading.png",
+              "squareImg": "cache/game/15.22/champion/Yunara/square.png",
+              "tileImg": "cache/game/15.22/champion/Yunara/tile.png"
+            },
+            "abilities": [
+              {
+                "identifier": "YunaraQ",
+                "displayName": "YunaraQ",
+                "slot": "Q",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 3,
+                "charges": 0,
+                "assets": {
+                  "spellName": "YunaraQ",
+                  "iconAsset": "cache/game/15.22/champion/Yunara/abilities/yunara_q.yunara.png",
+                  "iconName": "yunara_q.yunara.png"
+                }
+              },
+              {
+                "identifier": "YunaraW",
+                "displayName": "YunaraW",
+                "slot": "W",
+                "totalCooldown": 10,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "YunaraW",
+                  "iconAsset": "cache/game/15.22/champion/Yunara/abilities/yunara_w.yunara.png",
+                  "iconName": "yunara_w.yunara.png"
+                }
+              },
+              {
+                "identifier": "YunaraE",
+                "displayName": "YunaraE",
+                "slot": "E",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "YunaraE",
+                  "iconAsset": "cache/game/15.22/champion/Yunara/abilities/yunara_e.yunara.png",
+                  "iconName": "yunara_e.yunara.png"
+                }
+              },
+              {
+                "identifier": "YunaraR",
+                "displayName": "YunaraR",
+                "slot": "R",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 0,
+                "charges": 0,
+                "assets": {
+                  "spellName": "YunaraR",
+                  "iconAsset": "cache/game/15.22/champion/Yunara/abilities/yunara_r.yunara.png",
+                  "iconName": "yunara_r.yunara.png"
+                }
+              },
+              {
+                "identifier": "SummonerFlash",
+                "displayName": "SummonerFlash",
+                "slot": "D",
+                "totalCooldown": 84.420105,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Flash",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_flash.png",
+                  "iconName": "summoner_flash.png"
+                }
+              },
+              {
+                "identifier": "SummonerBarrier",
+                "displayName": "SummonerBarrier",
+                "slot": "F",
+                "totalCooldown": 12.492126,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Barrier",
+                  "iconAsset": "cache/game/15.22/summoner/summonerbarrier.png",
+                  "iconName": "summonerbarrier.png"
+                }
+              }
+            ],
+            "perks": [
+              {
+                "id": 8008,
+                "name": "Lethal Tempo",
+                "iconPath": "cache/game/15.22/perk/8008.png"
+              },
+              {
+                "id": 9111,
+                "name": "Triumph",
+                "iconPath": "cache/game/15.22/perk/9111.png"
+              },
+              {
+                "id": 9104,
+                "name": "Legend: Alacrity",
+                "iconPath": "cache/game/15.22/perk/9104.png"
+              },
+              {
+                "id": 8017,
+                "name": "Cut Down",
+                "iconPath": "cache/game/15.22/perk/8017.png"
+              },
+              {
+                "id": 8304,
+                "name": "Magical Footwear",
+                "iconPath": "cache/game/15.22/perk/8304.png"
+              },
+              {
+                "id": 8345,
+                "name": "Biscuit Delivery",
+                "iconPath": "cache/game/15.22/perk/8345.png"
+              },
+              {
+                "id": 5005,
+                "name": "Attack Speed",
+                "iconPath": "cache/game/15.22/perk/5005.png"
+              },
+              {
+                "id": 5008,
+                "name": "Adaptive Force",
+                "iconPath": "cache/game/15.22/perk/5008.png"
+              },
+              {
+                "id": 5011,
+                "name": "Health",
+                "iconPath": "cache/game/15.22/perk/5011.png"
+              }
+            ],
+            "health": {
+              "current": 1134.9,
+              "max": 1134.9,
+              "shield": 0,
+              "physicalShield": 0,
+              "magicalShield": 0
+            },
+            "resource": {
+              "type": "mana",
+              "current": 288.04718,
+              "max": 414.05
+            },
+            "stacksData": null,
+            "hasBaron": false,
+            "hasElder": false,
+            "level": 5,
+            "experience": {
+              "previousLevel": 1720,
+              "current": 2379.125,
+              "nextLevel": 2400
+            },
+            "timeToRespawn": 0
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000000",
+            "playerName": "Quang Tuyết",
+            "playerHashtag": "vn2",
+            "championAssets": {
+              "id": 25,
+              "alias": "Morgana",
+              "name": "Morgana",
+              "splashCenteredImg": "cache/game/15.22/champion/Morgana/splashCentered.jpg",
+              "splashImg": "cache/game/15.22/champion/Morgana/splash.jpg",
+              "loadingImg": "cache/game/15.22/champion/Morgana/loading.png",
+              "squareImg": "cache/game/15.22/champion/Morgana/square.png",
+              "tileImg": "cache/game/15.22/champion/Morgana/tile.png"
+            },
+            "abilities": [
+              {
+                "identifier": "MorganaQ",
+                "displayName": "MorganaQ",
+                "slot": "Q",
+                "totalCooldown": 9.52381,
+                "cooldown": 0,
+                "level": 3,
+                "charges": 0,
+                "assets": {
+                  "spellName": "MorganaQ",
+                  "iconAsset": "cache/game/15.22/champion/Morgana/abilities/fallenangel_darkbinding.png",
+                  "iconName": "fallenangel_darkbinding.png"
+                }
+              },
+              {
+                "identifier": "MorganaW",
+                "displayName": "MorganaW",
+                "slot": "W",
+                "totalCooldown": 11.428572,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "MorganaW",
+                  "iconAsset": "cache/game/15.22/champion/Morgana/abilities/fallenangel_tormentedsoil.png",
+                  "iconName": "fallenangel_tormentedsoil.png"
+                }
+              },
+              {
+                "identifier": "MorganaE",
+                "displayName": "MorganaE",
+                "slot": "E",
+                "totalCooldown": 2.5479126,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "MorganaE",
+                  "iconAsset": "cache/game/15.22/champion/Morgana/abilities/fallenangel_blackshield.png",
+                  "iconName": "fallenangel_blackshield.png"
+                }
+              },
+              {
+                "identifier": "MorganaR",
+                "displayName": "MorganaR",
+                "slot": "R",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 0,
+                "charges": 0,
+                "assets": {
+                  "spellName": "MorganaR",
+                  "iconAsset": "cache/game/15.22/champion/Morgana/abilities/fallenangel_purgatory.png",
+                  "iconName": "fallenangel_purgatory.png"
+                }
+              },
+              {
+                "identifier": "SummonerFlash",
+                "displayName": "SummonerFlash",
+                "slot": "D",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Flash",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_flash.png",
+                  "iconName": "summoner_flash.png"
+                }
+              },
+              {
+                "identifier": "SummonerDot",
+                "displayName": "SummonerDot",
+                "slot": "F",
+                "totalCooldown": 3.0050964,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Ignite",
+                  "iconAsset": "cache/game/15.22/summoner/summonerignite.png",
+                  "iconName": "summonerignite.png"
+                }
+              }
+            ],
+            "perks": [
+              {
+                "id": 8229,
+                "name": "Arcane Comet",
+                "iconPath": "cache/game/15.22/perk/8229.png"
+              },
+              {
+                "id": 8226,
+                "name": "Manaflow Band",
+                "iconPath": "cache/game/15.22/perk/8226.png"
+              },
+              {
+                "id": 8210,
+                "name": "Transcendence",
+                "iconPath": "cache/game/15.22/perk/8210.png"
+              },
+              {
+                "id": 8237,
+                "name": "Scorch",
+                "iconPath": "cache/game/15.22/perk/8237.png"
+              },
+              {
+                "id": 8126,
+                "name": "Cheap Shot",
+                "iconPath": "cache/game/15.22/perk/8126.png"
+              },
+              {
+                "id": 8106,
+                "name": "Ultimate Hunter",
+                "iconPath": "cache/game/15.22/perk/8106.png"
+              },
+              {
+                "id": 5008,
+                "name": "Adaptive Force",
+                "iconPath": "cache/game/15.22/perk/5008.png"
+              },
+              {
+                "id": 5008,
+                "name": "Adaptive Force",
+                "iconPath": "cache/game/15.22/perk/5008.png"
+              },
+              {
+                "id": 5001,
+                "name": "Health Scaling",
+                "iconPath": "cache/game/15.22/perk/5001.png"
+              }
+            ],
+            "health": {
+              "current": 1071.2814,
+              "max": 1101.36,
+              "shield": 0,
+              "physicalShield": 0,
+              "magicalShield": 0
+            },
+            "resource": {
+              "type": "mana",
+              "current": 679.65594,
+              "max": 700.4
+            },
+            "stacksData": null,
+            "hasBaron": false,
+            "hasElder": false,
+            "level": 5,
+            "experience": {
+              "previousLevel": 1720,
+              "current": 2290.8672,
+              "nextLevel": 2400
+            },
+            "timeToRespawn": 0
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "players": [
+          {
+            "id": "00000000-0000-0000-0000-000000000000",
+            "playerName": "WhTe",
+            "playerHashtag": "vn2",
+            "championAssets": {
+              "id": 875,
+              "alias": "Sett",
+              "name": "Sett",
+              "splashCenteredImg": "cache/game/15.22/champion/Sett/splashCentered.jpg",
+              "splashImg": "cache/game/15.22/champion/Sett/splash.jpg",
+              "loadingImg": "cache/game/15.22/champion/Sett/loading.png",
+              "squareImg": "cache/game/15.22/champion/Sett/square.png",
+              "tileImg": "cache/game/15.22/champion/Sett/tile.png"
+            },
+            "abilities": [
+              {
+                "identifier": "SettQ",
+                "displayName": "SettQ",
+                "slot": "Q",
+                "totalCooldown": 6,
+                "cooldown": 0,
+                "level": 4,
+                "charges": 0,
+                "assets": {
+                  "spellName": "SettQ",
+                  "iconAsset": "cache/game/15.22/champion/Sett/abilities/sett_q.png",
+                  "iconName": "sett_q.png"
+                }
+              },
+              {
+                "identifier": "SettW",
+                "displayName": "SettW",
+                "slot": "W",
+                "totalCooldown": 18,
+                "cooldown": 9.274414,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "SettW",
+                  "iconAsset": "cache/game/15.22/champion/Sett/abilities/sett_w.png",
+                  "iconName": "sett_w.png"
+                }
+              },
+              {
+                "identifier": "SettE",
+                "displayName": "SettE",
+                "slot": "E",
+                "totalCooldown": 16,
+                "cooldown": 4.194702,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "SettE",
+                  "iconAsset": "cache/game/15.22/champion/Sett/abilities/sett_e.png",
+                  "iconName": "sett_e.png"
+                }
+              },
+              {
+                "identifier": "SettR",
+                "displayName": "SettR",
+                "slot": "R",
+                "totalCooldown": 86.08441,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "SettR",
+                  "iconAsset": "cache/game/15.22/champion/Sett/abilities/sett_r.png",
+                  "iconName": "sett_r.png"
+                }
+              },
+              {
+                "identifier": "SummonerTeleport",
+                "displayName": "SummonerTeleport",
+                "slot": "D",
+                "totalCooldown": 258.29553,
+                "cooldown": 164.78741,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Teleport",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_teleport_new.png",
+                  "iconName": "summoner_teleport_new.png"
+                }
+              },
+              {
+                "identifier": "SummonerFlash",
+                "displayName": "SummonerFlash",
+                "slot": "F",
+                "totalCooldown": 69.73895,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Flash",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_flash.png",
+                  "iconName": "summoner_flash.png"
+                }
+              }
+            ],
+            "perks": [
+              {
+                "id": 8010,
+                "name": "Conqueror",
+                "iconPath": "cache/game/15.22/perk/8010.png"
+              },
+              {
+                "id": 9111,
+                "name": "Triumph",
+                "iconPath": "cache/game/15.22/perk/9111.png"
+              },
+              {
+                "id": 9104,
+                "name": "Legend: Alacrity",
+                "iconPath": "cache/game/15.22/perk/9104.png"
+              },
+              {
+                "id": 8299,
+                "name": "Last Stand",
+                "iconPath": "cache/game/15.22/perk/8299.png"
+              },
+              {
+                "id": 8401,
+                "name": "Shield Bash",
+                "iconPath": "cache/game/15.22/perk/8401.png"
+              },
+              {
+                "id": 8444,
+                "name": "Second Wind",
+                "iconPath": "cache/game/15.22/perk/8444.png"
+              },
+              {
+                "id": 5005,
+                "name": "Attack Speed",
+                "iconPath": "cache/game/15.22/perk/5005.png"
+              },
+              {
+                "id": 5008,
+                "name": "Adaptive Force",
+                "iconPath": "cache/game/15.22/perk/5008.png"
+              },
+              {
+                "id": 5001,
+                "name": "Health Scaling",
+                "iconPath": "cache/game/15.22/perk/5001.png"
+              }
+            ],
+            "health": {
+              "current": 1058.851,
+              "max": 1522.3301,
+              "shield": 0,
+              "physicalShield": 0,
+              "magicalShield": 0
+            },
+            "resource": {
+              "type": "gnarfury",
+              "current": 0,
+              "max": 761.16504
+            },
+            "stacksData": null,
+            "hasBaron": false,
+            "hasElder": false,
+            "level": 7,
+            "experience": {
+              "previousLevel": 3180,
+              "current": 3614.537,
+              "nextLevel": 4060
+            },
+            "timeToRespawn": 0
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000000",
+            "playerName": "phuxtrohhhg",
+            "playerHashtag": "57206",
+            "championAssets": {
+              "id": 5,
+              "alias": "XinZhao",
+              "name": "Xin Zhao",
+              "splashCenteredImg": "cache/game/15.22/champion/XinZhao/splashCentered.jpg",
+              "splashImg": "cache/game/15.22/champion/XinZhao/splash.jpg",
+              "loadingImg": "cache/game/15.22/champion/XinZhao/loading.png",
+              "squareImg": "cache/game/15.22/champion/XinZhao/square.png",
+              "tileImg": "cache/game/15.22/champion/XinZhao/tile.png"
+            },
+            "abilities": [
+              {
+                "identifier": "XinZhaoQ",
+                "displayName": "XinZhaoQ",
+                "slot": "Q",
+                "totalCooldown": 5.833333,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "XinZhaoQ",
+                  "iconAsset": "cache/game/15.22/champion/XinZhao/abilities/xinzhaoreworkq.xinzhaorework.png",
+                  "iconName": "xinzhaoreworkq.xinzhaorework.png"
+                }
+              },
+              {
+                "identifier": "XinZhaoW",
+                "displayName": "XinZhaoW",
+                "slot": "W",
+                "totalCooldown": 8.333333,
+                "cooldown": 1.1124268,
+                "level": 3,
+                "charges": 0,
+                "assets": {
+                  "spellName": "XinZhaoW",
+                  "iconAsset": "cache/game/15.22/champion/XinZhao/abilities/xinzhaoreworkw.xinzhaorework.png",
+                  "iconName": "xinzhaoreworkw.xinzhaorework.png"
+                }
+              },
+              {
+                "identifier": "XinZhaoE",
+                "displayName": "XinZhaoE",
+                "slot": "E",
+                "totalCooldown": 9.166666,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "XinZhaoE",
+                  "iconAsset": "cache/game/15.22/champion/XinZhao/abilities/xinzhaoreworke.xinzhaorework.png",
+                  "iconName": "xinzhaoreworke.xinzhaorework.png"
+                }
+              },
+              {
+                "identifier": "XinZhaoR",
+                "displayName": "XinZhaoR",
+                "slot": "R",
+                "totalCooldown": -1,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "XinZhaoR",
+                  "iconAsset": "cache/game/15.22/champion/XinZhao/abilities/xinzhaoreworkr.xinzhaorework.png",
+                  "iconName": "xinzhaoreworkr.xinzhaorework.png"
+                }
+              },
+              {
+                "identifier": "SummonerFlash",
+                "displayName": "SummonerFlash",
+                "slot": "D",
+                "totalCooldown": 90.53668,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Flash",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_flash.png",
+                  "iconName": "summoner_flash.png"
+                }
+              },
+              {
+                "identifier": "SummonerSmite",
+                "displayName": "SummonerSmite",
+                "slot": "F",
+                "totalCooldown": 76.27119,
+                "cooldown": 25.763062,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Smite",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_smite.png",
+                  "iconName": "summoner_smite.png"
+                }
+              }
+            ],
+            "perks": [
+              {
+                "id": 8010,
+                "name": "Conqueror",
+                "iconPath": "cache/game/15.22/perk/8010.png"
+              },
+              {
+                "id": 9111,
+                "name": "Triumph",
+                "iconPath": "cache/game/15.22/perk/9111.png"
+              },
+              {
+                "id": 9104,
+                "name": "Legend: Alacrity",
+                "iconPath": "cache/game/15.22/perk/9104.png"
+              },
+              {
+                "id": 8014,
+                "name": "Coup de Grace",
+                "iconPath": "cache/game/15.22/perk/8014.png"
+              },
+              {
+                "id": 8347,
+                "name": "Cosmic Insight",
+                "iconPath": "cache/game/15.22/perk/8347.png"
+              },
+              {
+                "id": 8304,
+                "name": "Magical Footwear",
+                "iconPath": "cache/game/15.22/perk/8304.png"
+              },
+              {
+                "id": 5005,
+                "name": "Attack Speed",
+                "iconPath": "cache/game/15.22/perk/5005.png"
+              },
+              {
+                "id": 5008,
+                "name": "Adaptive Force",
+                "iconPath": "cache/game/15.22/perk/5008.png"
+              },
+              {
+                "id": 5001,
+                "name": "Health Scaling",
+                "iconPath": "cache/game/15.22/perk/5001.png"
+              }
+            ],
+            "health": {
+              "current": 1003.5672,
+              "max": 1098.7001,
+              "shield": 0,
+              "physicalShield": 0,
+              "magicalShield": 0
+            },
+            "resource": {
+              "type": "mana",
+              "current": 460.14807,
+              "max": 491.25
+            },
+            "stacksData": null,
+            "hasBaron": false,
+            "hasElder": false,
+            "level": 6,
+            "experience": {
+              "previousLevel": 2400,
+              "current": 2757.7415,
+              "nextLevel": 3180
+            },
+            "timeToRespawn": 0
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000000",
+            "playerName": "Vipers",
+            "playerHashtag": "2606",
+            "championAssets": {
+              "id": 518,
+              "alias": "Neeko",
+              "name": "Neeko",
+              "splashCenteredImg": "cache/game/15.22/champion/Neeko/splashCentered.jpg",
+              "splashImg": "cache/game/15.22/champion/Neeko/splash.jpg",
+              "loadingImg": "cache/game/15.22/champion/Neeko/loading.png",
+              "squareImg": "cache/game/15.22/champion/Neeko/square.png",
+              "tileImg": "cache/game/15.22/champion/Neeko/tile.png"
+            },
+            "abilities": [
+              {
+                "identifier": "NeekoQ",
+                "displayName": "NeekoQ",
+                "slot": "Q",
+                "totalCooldown": 6.5217395,
+                "cooldown": 4.506836,
+                "level": 4,
+                "charges": 0,
+                "assets": {
+                  "spellName": "NeekoQ",
+                  "iconAsset": "cache/game/15.22/champion/Neeko/abilities/neeko_q.png",
+                  "iconName": "neeko_q.png"
+                }
+              },
+              {
+                "identifier": "NeekoW",
+                "displayName": "NeekoW",
+                "slot": "W",
+                "totalCooldown": 13.913044,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "NeekoW",
+                  "iconAsset": "cache/game/15.22/champion/Neeko/abilities/neeko_w.png",
+                  "iconName": "neeko_w.png"
+                }
+              },
+              {
+                "identifier": "NeekoE",
+                "displayName": "NeekoE",
+                "slot": "E",
+                "totalCooldown": 10.434783,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "NeekoE",
+                  "iconAsset": "cache/game/15.22/champion/Neeko/abilities/neeko_e.png",
+                  "iconName": "neeko_e.png"
+                }
+              },
+              {
+                "identifier": "NeekoR",
+                "displayName": "NeekoR",
+                "slot": "R",
+                "totalCooldown": 80.852905,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "NeekoR",
+                  "iconAsset": "cache/game/15.22/champion/Neeko/abilities/neeko_r.png",
+                  "iconName": "neeko_r.png"
+                }
+              },
+              {
+                "identifier": "SummonerTeleport",
+                "displayName": "SummonerTeleport",
+                "slot": "D",
+                "totalCooldown": 122.995544,
+                "cooldown": 29.487427,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Teleport",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_teleport_new.png",
+                  "iconName": "summoner_teleport_new.png"
+                }
+              },
+              {
+                "identifier": "SummonerFlash",
+                "displayName": "SummonerFlash",
+                "slot": "F",
+                "totalCooldown": 229.03845,
+                "cooldown": 135.53033,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Flash",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_flash.png",
+                  "iconName": "summoner_flash.png"
+                }
+              }
+            ],
+            "perks": [
+              {
+                "id": 8229,
+                "name": "Arcane Comet",
+                "iconPath": "cache/game/15.22/perk/8229.png"
+              },
+              {
+                "id": 8226,
+                "name": "Manaflow Band",
+                "iconPath": "cache/game/15.22/perk/8226.png"
+              },
+              {
+                "id": 8210,
+                "name": "Transcendence",
+                "iconPath": "cache/game/15.22/perk/8210.png"
+              },
+              {
+                "id": 8237,
+                "name": "Scorch",
+                "iconPath": "cache/game/15.22/perk/8237.png"
+              },
+              {
+                "id": 8345,
+                "name": "Biscuit Delivery",
+                "iconPath": "cache/game/15.22/perk/8345.png"
+              },
+              {
+                "id": 8347,
+                "name": "Cosmic Insight",
+                "iconPath": "cache/game/15.22/perk/8347.png"
+              },
+              {
+                "id": 5005,
+                "name": "Attack Speed",
+                "iconPath": "cache/game/15.22/perk/5005.png"
+              },
+              {
+                "id": 5008,
+                "name": "Adaptive Force",
+                "iconPath": "cache/game/15.22/perk/5008.png"
+              },
+              {
+                "id": 5001,
+                "name": "Health Scaling",
+                "iconPath": "cache/game/15.22/perk/5001.png"
+              }
+            ],
+            "health": {
+              "current": 1235.4508,
+              "max": 1333.88,
+              "shield": 0,
+              "physicalShield": 0,
+              "magicalShield": 0
+            },
+            "resource": {
+              "type": "mana",
+              "current": 953.8535,
+              "max": 1145.35
+            },
+            "stacksData": null,
+            "hasBaron": false,
+            "hasElder": false,
+            "level": 7,
+            "experience": {
+              "previousLevel": 3180,
+              "current": 3669.195,
+              "nextLevel": 4060
+            },
+            "timeToRespawn": 0
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000000",
+            "playerName": "Beacon",
+            "playerHashtag": "DCN4",
+            "championAssets": {
+              "id": 145,
+              "alias": "Kaisa",
+              "name": "Kai'Sa",
+              "splashCenteredImg": "cache/game/15.22/champion/Kaisa/splashCentered.jpg",
+              "splashImg": "cache/game/15.22/champion/Kaisa/splash.jpg",
+              "loadingImg": "cache/game/15.22/champion/Kaisa/loading.png",
+              "squareImg": "cache/game/15.22/champion/Kaisa/square.png",
+              "tileImg": "cache/game/15.22/champion/Kaisa/tile.png"
+            },
+            "abilities": [
+              {
+                "identifier": "KaisaQ",
+                "displayName": "KaisaQ",
+                "slot": "Q",
+                "totalCooldown": 8,
+                "cooldown": 0,
+                "level": 3,
+                "charges": 0,
+                "assets": {
+                  "spellName": "KaisaQ",
+                  "iconAsset": "cache/game/15.22/champion/Kaisa/abilities/kaisa_q.png",
+                  "iconName": "kaisa_q.png"
+                }
+              },
+              {
+                "identifier": "KaisaW",
+                "displayName": "KaisaW",
+                "slot": "W",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "KaisaW",
+                  "iconAsset": "cache/game/15.22/champion/Kaisa/abilities/kaisa_w.png",
+                  "iconName": "kaisa_w.png"
+                }
+              },
+              {
+                "identifier": "KaisaE",
+                "displayName": "KaisaE",
+                "slot": "E",
+                "totalCooldown": 16,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "KaisaE",
+                  "iconAsset": "cache/game/15.22/champion/Kaisa/abilities/kaisa_e.png",
+                  "iconName": "kaisa_e.png"
+                }
+              },
+              {
+                "identifier": "KaisaR",
+                "displayName": "KaisaR",
+                "slot": "R",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "KaisaR",
+                  "iconAsset": "cache/game/15.22/champion/Kaisa/abilities/kaisa_r.png",
+                  "iconName": "kaisa_r.png"
+                }
+              },
+              {
+                "identifier": "SummonerFlash",
+                "displayName": "SummonerFlash",
+                "slot": "D",
+                "totalCooldown": 117.427734,
+                "cooldown": 23.919617,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Flash",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_flash.png",
+                  "iconName": "summoner_flash.png"
+                }
+              },
+              {
+                "identifier": "SummonerBarrier",
+                "displayName": "SummonerBarrier",
+                "slot": "F",
+                "totalCooldown": 3.706482,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Barrier",
+                  "iconAsset": "cache/game/15.22/summoner/summonerbarrier.png",
+                  "iconName": "summonerbarrier.png"
+                }
+              }
+            ],
+            "perks": [
+              {
+                "id": 8008,
+                "name": "Lethal Tempo",
+                "iconPath": "cache/game/15.22/perk/8008.png"
+              },
+              {
+                "id": 8009,
+                "name": "Presence of Mind",
+                "iconPath": "cache/game/15.22/perk/8009.png"
+              },
+              {
+                "id": 9103,
+                "name": "Legend: Bloodline",
+                "iconPath": "cache/game/15.22/perk/9103.png"
+              },
+              {
+                "id": 8014,
+                "name": "Coup de Grace",
+                "iconPath": "cache/game/15.22/perk/8014.png"
+              },
+              {
+                "id": 8345,
+                "name": "Biscuit Delivery",
+                "iconPath": "cache/game/15.22/perk/8345.png"
+              },
+              {
+                "id": 8304,
+                "name": "Magical Footwear",
+                "iconPath": "cache/game/15.22/perk/8304.png"
+              },
+              {
+                "id": 5005,
+                "name": "Attack Speed",
+                "iconPath": "cache/game/15.22/perk/5005.png"
+              },
+              {
+                "id": 5008,
+                "name": "Adaptive Force",
+                "iconPath": "cache/game/15.22/perk/5008.png"
+              },
+              {
+                "id": 5001,
+                "name": "Health Scaling",
+                "iconPath": "cache/game/15.22/perk/5001.png"
+              }
+            ],
+            "health": {
+              "current": 1200.6416,
+              "max": 1242.9,
+              "shield": 0,
+              "physicalShield": 0,
+              "magicalShield": 0
+            },
+            "resource": {
+              "type": "mana",
+              "current": 503,
+              "max": 503
+            },
+            "stacksData": null,
+            "hasBaron": false,
+            "hasElder": false,
+            "level": 6,
+            "experience": {
+              "previousLevel": 2400,
+              "current": 2716.8533,
+              "nextLevel": 3180
+            },
+            "timeToRespawn": 0
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000000",
+            "playerName": "T1 Gumashusi",
+            "playerHashtag": "vn2",
+            "championAssets": {
+              "id": 53,
+              "alias": "Blitzcrank",
+              "name": "Blitzcrank",
+              "splashCenteredImg": "cache/game/15.22/champion/Blitzcrank/splashCentered.jpg",
+              "splashImg": "cache/game/15.22/champion/Blitzcrank/splash.jpg",
+              "loadingImg": "cache/game/15.22/champion/Blitzcrank/loading.png",
+              "squareImg": "cache/game/15.22/champion/Blitzcrank/square.png",
+              "tileImg": "cache/game/15.22/champion/Blitzcrank/tile.png"
+            },
+            "abilities": [
+              {
+                "identifier": "RocketGrab",
+                "displayName": "RocketGrab",
+                "slot": "Q",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 2,
+                "charges": 0,
+                "assets": {
+                  "spellName": "RocketGrab",
+                  "iconAsset": "cache/game/15.22/champion/Blitzcrank/abilities/blitzcrankq.png",
+                  "iconName": "blitzcrankq.png"
+                }
+              },
+              {
+                "identifier": "Overdrive",
+                "displayName": "Overdrive",
+                "slot": "W",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Overdrive",
+                  "iconAsset": "cache/game/15.22/champion/Blitzcrank/abilities/blitzcrankw.png",
+                  "iconName": "blitzcrankw.png"
+                }
+              },
+              {
+                "identifier": "PowerFist",
+                "displayName": "PowerFist",
+                "slot": "E",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 2,
+                "charges": 0,
+                "assets": {
+                  "spellName": "PowerFist",
+                  "iconAsset": "cache/game/15.22/champion/Blitzcrank/abilities/blitzcranke.png",
+                  "iconName": "blitzcranke.png"
+                }
+              },
+              {
+                "identifier": "StaticField",
+                "displayName": "StaticField",
+                "slot": "R",
+                "totalCooldown": 0,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "StaticField",
+                  "iconAsset": "cache/game/15.22/champion/Blitzcrank/abilities/blitzcrankr.png",
+                  "iconName": "blitzcrankr.png"
+                }
+              },
+              {
+                "identifier": "SummonerFlashPerksHextechFlashtraptionV2",
+                "displayName": "SummonerFlashPerksHextechFlashtraptionV2",
+                "slot": "D",
+                "totalCooldown": 20,
+                "cooldown": 0,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "summoner_flashperkshextechflashtraptionblue",
+                  "iconAsset": "cache/game/15.22/summoner/summoner_flashperkshextechflashtraptionblue.png",
+                  "iconName": "summoner_flashperkshextechflashtraptionblue.png"
+                }
+              },
+              {
+                "identifier": "SummonerDot",
+                "displayName": "SummonerDot",
+                "slot": "F",
+                "totalCooldown": 105.92859,
+                "cooldown": 12.420471,
+                "level": 1,
+                "charges": 0,
+                "assets": {
+                  "spellName": "Ignite",
+                  "iconAsset": "cache/game/15.22/summoner/summonerignite.png",
+                  "iconName": "summonerignite.png"
+                }
+              }
+            ],
+            "perks": [
+              {
+                "id": 8351,
+                "name": "Glacial Augment",
+                "iconPath": "cache/game/15.22/perk/8351.png"
+              },
+              {
+                "id": 8306,
+                "name": "Hextech Flashtraption",
+                "iconPath": "cache/game/15.22/perk/8306.png"
+              },
+              {
+                "id": 8345,
+                "name": "Biscuit Delivery",
+                "iconPath": "cache/game/15.22/perk/8345.png"
+              },
+              {
+                "id": 8347,
+                "name": "Cosmic Insight",
+                "iconPath": "cache/game/15.22/perk/8347.png"
+              },
+              {
+                "id": 8473,
+                "name": "Bone Plating",
+                "iconPath": "cache/game/15.22/perk/8473.png"
+              },
+              {
+                "id": 8242,
+                "name": "Unflinching",
+                "iconPath": "cache/game/15.22/perk/8242.png"
+              },
+              {
+                "id": 5007,
+                "name": "Ability Haste",
+                "iconPath": "cache/game/15.22/perk/5007.png"
+              },
+              {
+                "id": 5001,
+                "name": "Health Scaling",
+                "iconPath": "cache/game/15.22/perk/5001.png"
+              },
+              {
+                "id": 5001,
+                "name": "Health Scaling",
+                "iconPath": "cache/game/15.22/perk/5001.png"
+              }
+            ],
+            "health": {
+              "current": 975.6388,
+              "max": 1540.55,
+              "shield": 0,
+              "physicalShield": 0,
+              "magicalShield": 0
+            },
+            "resource": {
+              "type": "mana",
+              "current": 425,
+              "max": 425
+            },
+            "stacksData": null,
+            "hasBaron": false,
+            "hasElder": false,
+            "level": 6,
+            "experience": {
+              "previousLevel": 2400,
+              "current": 2809.9531,
+              "nextLevel": 3180
+            },
+            "timeToRespawn": 0
+          }
+        ]
+      }
+    ],
+    "scoreboardBottom": {
+      "gameTime": 514.7114,
+      "teams": [
+        {
+          "id": "1",
+          "name": "s",
+          "tag": "s",
+          "players": [
+            {
+              "champion": {
+                "id": 516,
+                "alias": "Ornn",
+                "name": "Ornn",
+                "splashCenteredImg": "cache/game/15.22/champion/Ornn/splashCentered.jpg",
+                "splashImg": "cache/game/15.22/champion/Ornn/splash.jpg",
+                "loadingImg": "cache/game/15.22/champion/Ornn/loading.png",
+                "squareImg": "cache/game/15.22/champion/Ornn/square.png",
+                "tileImg": "cache/game/15.22/champion/Ornn/tile.png"
+              },
+              "name": "ZinC1012#4713",
+              "kills": 1,
+              "deaths": 2,
+              "assists": 0,
+              "level": 7,
+              "gold": 456.176,
+              "totalGold": 2706.1924,
+              "creepScore": 48,
+              "visionScore": 4.7047534,
+              "shutdown": 0,
+              "respawnTimeRemaining": 0,
+              "hasFeatsOfStrength": false,
+              "items": [
+                {
+                  "id": 2003,
+                  "slot": 0,
+                  "displayName": "Health Potion",
+                  "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+                  "modifierUrl": null,
+                  "cost": 50,
+                  "count": 1,
+                  "combineCost": 50,
+                  "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1054,
+                  "slot": 1,
+                  "displayName": "Doran's Shield",
+                  "assetUrl": "cache/game/15.22/item/item/1054_tank_t1_doransshield.png",
+                  "modifierUrl": null,
+                  "cost": 450,
+                  "count": 1,
+                  "combineCost": 450,
+                  "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3801,
+                  "slot": 2,
+                  "displayName": "Crystalline Bracer",
+                  "assetUrl": "cache/game/15.22/item/item/3801_tank_t2_crystallinebracer.png",
+                  "modifierUrl": null,
+                  "cost": 800,
+                  "count": 1,
+                  "combineCost": 100,
+                  "stats": [800, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3076,
+                  "slot": 3,
+                  "displayName": "Bramble Vest",
+                  "assetUrl": "cache/game/15.22/item/item/3076_tank_t2_bramblevest.png",
+                  "modifierUrl": null,
+                  "cost": 800,
+                  "count": 1,
+                  "combineCost": 200,
+                  "stats": [
+                    800, 51.433716, 29.014761, 17.38404, 0, 0, 0, 0, 0, 0
+                  ],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 29.014761
+                },
+                {
+                  "id": 3340,
+                  "slot": 6,
+                  "displayName": "Stealth Ward",
+                  "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+                  "modifierUrl": null,
+                  "cost": 0,
+                  "count": 1,
+                  "combineCost": 0,
+                  "stats": [
+                    0, 0, 3, 99.17647, 182.47058, 2, 3, 3.0811217, 0, 0
+                  ],
+                  "stacks": 3
+                }
+              ]
+            },
+            {
+              "champion": {
+                "id": 517,
+                "alias": "Sylas",
+                "name": "Sylas",
+                "splashCenteredImg": "cache/game/15.22/champion/Sylas/splashCentered.jpg",
+                "splashImg": "cache/game/15.22/champion/Sylas/splash.jpg",
+                "loadingImg": "cache/game/15.22/champion/Sylas/loading.png",
+                "squareImg": "cache/game/15.22/champion/Sylas/square.png",
+                "tileImg": "cache/game/15.22/champion/Sylas/tile.png"
+              },
+              "name": "1012888888999999#12999",
+              "kills": 1,
+              "deaths": 3,
+              "assists": 2,
+              "level": 6,
+              "gold": 617.9054,
+              "totalGold": 3192.917,
+              "creepScore": 43,
+              "visionScore": 5.9047065,
+              "shutdown": 0,
+              "respawnTimeRemaining": 0,
+              "hasFeatsOfStrength": false,
+              "items": [
+                {
+                  "id": 1102,
+                  "slot": 0,
+                  "displayName": "Gustwalker Hatchling",
+                  "assetUrl": "cache/game/15.22/item/item/1102_jungle_t1_gustwalkerhatchling.png",
+                  "modifierUrl": null,
+                  "cost": 450,
+                  "count": 1,
+                  "combineCost": 450,
+                  "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 23
+                },
+                {
+                  "id": 1026,
+                  "slot": 1,
+                  "displayName": "Blasting Wand",
+                  "assetUrl": "cache/game/15.22/item/item/1026_mage_t1_blastingwand.png",
+                  "modifierUrl": null,
+                  "cost": 850,
+                  "count": 1,
+                  "combineCost": 850,
+                  "stats": [850, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3113,
+                  "slot": 2,
+                  "displayName": "Aether Wisp",
+                  "assetUrl": "cache/game/15.22/item/item/3113_mage_t2_aetherwisp.png",
+                  "modifierUrl": null,
+                  "cost": 900,
+                  "count": 1,
+                  "combineCost": 500,
+                  "stats": [900, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 2022,
+                  "slot": 3,
+                  "displayName": "Glowing Mote",
+                  "assetUrl": "cache/game/15.22/item/item/2022_glowingmote.png",
+                  "modifierUrl": null,
+                  "cost": 250,
+                  "count": 1,
+                  "combineCost": 250,
+                  "stats": [250, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 2055,
+                  "slot": 4,
+                  "displayName": "Control Ward",
+                  "assetUrl": "cache/game/15.22/item/item/2055_class_t1_controlward.png",
+                  "modifierUrl": null,
+                  "cost": 75,
+                  "count": 1,
+                  "combineCost": 75,
+                  "stats": [75, 0, 1, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 1
+                },
+                {
+                  "id": 3364,
+                  "slot": 6,
+                  "displayName": "Oracle Lens",
+                  "assetUrl": "cache/game/15.22/item/item/3364_class_t1_oracleslens.png",
+                  "modifierUrl": null,
+                  "cost": 0,
+                  "count": 1,
+                  "combineCost": 0,
+                  "stats": [0, 0, 114.7978, 0, 110.661766, 2, 0, 0, 630, 0],
+                  "stacks": 114.7978
+                }
+              ]
+            },
+            {
+              "champion": {
+                "id": 157,
+                "alias": "Yasuo",
+                "name": "Yasuo",
+                "splashCenteredImg": "cache/game/15.22/champion/Yasuo/splashCentered.jpg",
+                "splashImg": "cache/game/15.22/champion/Yasuo/splash.jpg",
+                "loadingImg": "cache/game/15.22/champion/Yasuo/loading.png",
+                "squareImg": "cache/game/15.22/champion/Yasuo/square.png",
+                "tileImg": "cache/game/15.22/champion/Yasuo/tile.png"
+              },
+              "name": "TrùmCuối#6504",
+              "kills": 0,
+              "deaths": 3,
+              "assists": 0,
+              "level": 7,
+              "gold": 179.60129,
+              "totalGold": 2454.6162,
+              "creepScore": 55,
+              "visionScore": 3.8720145,
+              "shutdown": 0,
+              "respawnTimeRemaining": 0,
+              "hasFeatsOfStrength": false,
+              "items": [
+                {
+                  "id": 1055,
+                  "slot": 0,
+                  "displayName": "Doran's Blade",
+                  "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+                  "modifierUrl": null,
+                  "cost": 450,
+                  "count": 1,
+                  "combineCost": 450,
+                  "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3006,
+                  "slot": 1,
+                  "displayName": "Berserker's Greaves",
+                  "assetUrl": "cache/game/15.22/item/item/3006_class_t2_berserkersgreaves.png",
+                  "modifierUrl": null,
+                  "cost": 1100,
+                  "count": 1,
+                  "combineCost": 300,
+                  "stats": [1100, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1036,
+                  "slot": 2,
+                  "displayName": "Long Sword",
+                  "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+                  "modifierUrl": null,
+                  "cost": 350,
+                  "count": 1,
+                  "combineCost": 350,
+                  "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1042,
+                  "slot": 3,
+                  "displayName": "Dagger",
+                  "assetUrl": "cache/game/15.22/item/item/1042_base_t1_dagger.png",
+                  "modifierUrl": null,
+                  "cost": 250,
+                  "count": 1,
+                  "combineCost": 250,
+                  "stats": [250, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3340,
+                  "slot": 6,
+                  "displayName": "Stealth Ward",
+                  "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+                  "modifierUrl": null,
+                  "cost": 0,
+                  "count": 1,
+                  "combineCost": 0,
+                  "stats": [0, 0, 3, 99.17647, 182.47058, 2, 0, 0, 0, 0],
+                  "stacks": 3
+                }
+              ]
+            },
+            {
+              "champion": {
+                "id": 804,
+                "alias": "Yunara",
+                "name": "Yunara",
+                "splashCenteredImg": "cache/game/15.22/champion/Yunara/splashCentered.jpg",
+                "splashImg": "cache/game/15.22/champion/Yunara/splash.jpg",
+                "loadingImg": "cache/game/15.22/champion/Yunara/loading.png",
+                "squareImg": "cache/game/15.22/champion/Yunara/square.png",
+                "tileImg": "cache/game/15.22/champion/Yunara/tile.png"
+              },
+              "name": "Mỳ Kaisa Tế#1010",
+              "kills": 0,
+              "deaths": 2,
+              "assists": 2,
+              "level": 5,
+              "gold": 990.60266,
+              "totalGold": 2440.616,
+              "creepScore": 45,
+              "visionScore": 3.069966,
+              "shutdown": 0,
+              "respawnTimeRemaining": 0,
+              "hasFeatsOfStrength": false,
+              "items": [
+                {
+                  "id": 2010,
+                  "slot": 0,
+                  "displayName": "Total Biscuit of Everlasting Will",
+                  "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+                  "modifierUrl": null,
+                  "cost": 50,
+                  "count": 1,
+                  "combineCost": 50,
+                  "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3144,
+                  "slot": 1,
+                  "displayName": "Scout's Slingshot",
+                  "assetUrl": "cache/game/15.22/item/item/3144_scoutslingshot.png",
+                  "modifierUrl": null,
+                  "cost": 600,
+                  "count": 1,
+                  "combineCost": 100,
+                  "stats": [600, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 40,
+                  "stacks": 0
+                },
+                {
+                  "id": 1036,
+                  "slot": 2,
+                  "displayName": "Long Sword",
+                  "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+                  "modifierUrl": null,
+                  "cost": 350,
+                  "count": 1,
+                  "combineCost": 350,
+                  "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1055,
+                  "slot": 3,
+                  "displayName": "Doran's Blade",
+                  "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+                  "modifierUrl": null,
+                  "cost": 450,
+                  "count": 1,
+                  "combineCost": 450,
+                  "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3340,
+                  "slot": 6,
+                  "displayName": "Stealth Ward",
+                  "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+                  "modifierUrl": null,
+                  "cost": 0,
+                  "count": 1,
+                  "combineCost": 0,
+                  "stats": [0, 0, 3, 99.17647, 182.47058, 2, 3, 3.069966, 0, 0],
+                  "stacks": 3
+                }
+              ]
+            },
+            {
+              "champion": {
+                "id": 25,
+                "alias": "Morgana",
+                "name": "Morgana",
+                "splashCenteredImg": "cache/game/15.22/champion/Morgana/splashCentered.jpg",
+                "splashImg": "cache/game/15.22/champion/Morgana/splash.jpg",
+                "loadingImg": "cache/game/15.22/champion/Morgana/loading.png",
+                "squareImg": "cache/game/15.22/champion/Morgana/square.png",
+                "tileImg": "cache/game/15.22/champion/Morgana/tile.png"
+              },
+              "name": "Quang Tuyết#vn2",
+              "kills": 2,
+              "deaths": 4,
+              "assists": 1,
+              "level": 5,
+              "gold": 969.193,
+              "totalGold": 2869.1653,
+              "creepScore": 11,
+              "visionScore": 3.155548,
+              "shutdown": 0,
+              "respawnTimeRemaining": 0,
+              "hasFeatsOfStrength": false,
+              "items": [
+                {
+                  "id": 3866,
+                  "slot": 0,
+                  "displayName": "Runic Compass",
+                  "assetUrl": "cache/game/15.22/item/item/3866_runiccompass.png",
+                  "modifierUrl": null,
+                  "cost": 400,
+                  "count": 1,
+                  "combineCost": 400,
+                  "stats": [400, 2, 0, 0, 489.5, 2, 3, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0.5,
+                  "stacks": 0
+                },
+                {
+                  "id": 1001,
+                  "slot": 2,
+                  "displayName": "Boots",
+                  "assetUrl": "cache/game/15.22/item/item/1001_class_t1_bootsofspeed.png",
+                  "modifierUrl": null,
+                  "cost": 300,
+                  "count": 1,
+                  "combineCost": 300,
+                  "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1052,
+                  "slot": 3,
+                  "displayName": "Amplifying Tome",
+                  "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+                  "modifierUrl": null,
+                  "cost": 400,
+                  "count": 1,
+                  "combineCost": 400,
+                  "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1052,
+                  "slot": 4,
+                  "displayName": "Amplifying Tome",
+                  "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+                  "modifierUrl": null,
+                  "cost": 400,
+                  "count": 1,
+                  "combineCost": 400,
+                  "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1029,
+                  "slot": 5,
+                  "displayName": "Cloth Armor",
+                  "assetUrl": "cache/game/15.22/item/item/1029_base_t1_clotharmor.png",
+                  "modifierUrl": null,
+                  "cost": 300,
+                  "count": 1,
+                  "combineCost": 300,
+                  "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3340,
+                  "slot": 6,
+                  "displayName": "Stealth Ward",
+                  "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+                  "modifierUrl": null,
+                  "cost": 0,
+                  "count": 1,
+                  "combineCost": 0,
+                  "stats": [0, 2, 3, 99.17647, 182.47058, 2, 3, 3.155548, 0, 0],
+                  "stacks": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "name": "a",
+          "tag": "a",
+          "players": [
+            {
+              "champion": {
+                "id": 875,
+                "alias": "Sett",
+                "name": "Sett",
+                "splashCenteredImg": "cache/game/15.22/champion/Sett/splashCentered.jpg",
+                "splashImg": "cache/game/15.22/champion/Sett/splash.jpg",
+                "loadingImg": "cache/game/15.22/champion/Sett/loading.png",
+                "squareImg": "cache/game/15.22/champion/Sett/square.png",
+                "tileImg": "cache/game/15.22/champion/Sett/tile.png"
+              },
+              "name": "WhTe#vn2",
+              "kills": 2,
+              "deaths": 1,
+              "assists": 0,
+              "level": 7,
+              "gold": 734.5342,
+              "totalGold": 3259.546,
+              "creepScore": 53,
+              "visionScore": 1.5036601,
+              "shutdown": 0,
+              "respawnTimeRemaining": 0,
+              "hasFeatsOfStrength": false,
+              "items": [
+                {
+                  "id": 1055,
+                  "slot": 0,
+                  "displayName": "Doran's Blade",
+                  "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+                  "modifierUrl": null,
+                  "cost": 450,
+                  "count": 1,
+                  "combineCost": 450,
+                  "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3077,
+                  "slot": 1,
+                  "displayName": "Tiamat",
+                  "assetUrl": "cache/game/15.22/item/item/3077_fighter_t2_tiamat.png",
+                  "modifierUrl": null,
+                  "cost": 1200,
+                  "count": 1,
+                  "combineCost": 500,
+                  "stats": [1200, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 2003,
+                  "slot": 2,
+                  "displayName": "Health Potion",
+                  "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+                  "modifierUrl": null,
+                  "cost": 50,
+                  "count": 1,
+                  "combineCost": 50,
+                  "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1036,
+                  "slot": 3,
+                  "displayName": "Long Sword",
+                  "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+                  "modifierUrl": null,
+                  "cost": 350,
+                  "count": 1,
+                  "combineCost": 350,
+                  "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1028,
+                  "slot": 4,
+                  "displayName": "Ruby Crystal",
+                  "assetUrl": "cache/game/15.22/item/item/1028_base_t1_rubycrystal.png",
+                  "modifierUrl": null,
+                  "cost": 400,
+                  "count": 1,
+                  "combineCost": 400,
+                  "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3340,
+                  "slot": 6,
+                  "displayName": "Stealth Ward",
+                  "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+                  "modifierUrl": null,
+                  "cost": 0,
+                  "count": 1,
+                  "combineCost": 0,
+                  "stats": [
+                    0, 1, 3, 99.17647, 182.47058, 2, 3, 1.5036601, 0, 0
+                  ],
+                  "stacks": 3
+                }
+              ]
+            },
+            {
+              "champion": {
+                "id": 5,
+                "alias": "XinZhao",
+                "name": "Xin Zhao",
+                "splashCenteredImg": "cache/game/15.22/champion/XinZhao/splashCentered.jpg",
+                "splashImg": "cache/game/15.22/champion/XinZhao/splash.jpg",
+                "loadingImg": "cache/game/15.22/champion/XinZhao/loading.png",
+                "squareImg": "cache/game/15.22/champion/XinZhao/square.png",
+                "tileImg": "cache/game/15.22/champion/XinZhao/tile.png"
+              },
+              "name": "phuxtrohhhg#57206",
+              "kills": 1,
+              "deaths": 1,
+              "assists": 3,
+              "level": 6,
+              "gold": 1773.9907,
+              "totalGold": 3273.9963,
+              "creepScore": 51,
+              "visionScore": 6.196248,
+              "shutdown": 34.24353,
+              "respawnTimeRemaining": 0,
+              "hasFeatsOfStrength": false,
+              "items": [
+                {
+                  "id": 1101,
+                  "slot": 0,
+                  "displayName": "Scorchclaw Pup",
+                  "assetUrl": "cache/game/15.22/item/item/1101_jungle_t1_scorchclawpup.png",
+                  "modifierUrl": null,
+                  "cost": 450,
+                  "count": 1,
+                  "combineCost": 450,
+                  "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 22
+                },
+                {
+                  "id": 3133,
+                  "slot": 1,
+                  "displayName": "Caulfield's Warhammer",
+                  "assetUrl": "cache/game/15.22/item/item/3133_fighter_t2_caulfieldswarhammer.png",
+                  "modifierUrl": null,
+                  "cost": 1050,
+                  "count": 1,
+                  "combineCost": 100,
+                  "stats": [1050, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3340,
+                  "slot": 6,
+                  "displayName": "Stealth Ward",
+                  "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+                  "modifierUrl": null,
+                  "cost": 0,
+                  "count": 1,
+                  "combineCost": 0,
+                  "stats": [0, 1, 3, 99.17647, 165.88234, 2, 3, 6.196248, 0, 0],
+                  "stacks": 3
+                }
+              ]
+            },
+            {
+              "champion": {
+                "id": 518,
+                "alias": "Neeko",
+                "name": "Neeko",
+                "splashCenteredImg": "cache/game/15.22/champion/Neeko/splashCentered.jpg",
+                "splashImg": "cache/game/15.22/champion/Neeko/splash.jpg",
+                "loadingImg": "cache/game/15.22/champion/Neeko/loading.png",
+                "squareImg": "cache/game/15.22/champion/Neeko/square.png",
+                "tileImg": "cache/game/15.22/champion/Neeko/tile.png"
+              },
+              "name": "Vipers#2606",
+              "kills": 4,
+              "deaths": 0,
+              "assists": 1,
+              "level": 7,
+              "gold": 1380.5964,
+              "totalGold": 3480.6072,
+              "creepScore": 44,
+              "visionScore": 1.5130955,
+              "shutdown": 337.68042,
+              "respawnTimeRemaining": 0,
+              "hasFeatsOfStrength": false,
+              "items": [
+                {
+                  "id": 1056,
+                  "slot": 0,
+                  "displayName": "Doran's Ring",
+                  "assetUrl": "cache/game/15.22/item/item/1056_mage_t1_doransring.png",
+                  "modifierUrl": null,
+                  "cost": 400,
+                  "count": 1,
+                  "combineCost": 400,
+                  "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 2003,
+                  "slot": 1,
+                  "displayName": "Health Potion",
+                  "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+                  "modifierUrl": null,
+                  "cost": 50,
+                  "count": 1,
+                  "combineCost": 50,
+                  "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3802,
+                  "slot": 2,
+                  "displayName": "Lost Chapter",
+                  "assetUrl": "cache/game/15.22/item/item/3802_mage_tier2_lostchapter.png",
+                  "modifierUrl": null,
+                  "cost": 1200,
+                  "count": 1,
+                  "combineCost": 250,
+                  "stats": [1200, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1052,
+                  "slot": 3,
+                  "displayName": "Amplifying Tome",
+                  "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+                  "modifierUrl": null,
+                  "cost": 400,
+                  "count": 1,
+                  "combineCost": 400,
+                  "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 2010,
+                  "slot": 5,
+                  "displayName": "Total Biscuit of Everlasting Will",
+                  "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+                  "modifierUrl": null,
+                  "cost": 50,
+                  "count": 1,
+                  "combineCost": 50,
+                  "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3340,
+                  "slot": 6,
+                  "displayName": "Stealth Ward",
+                  "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+                  "modifierUrl": null,
+                  "cost": 0,
+                  "count": 1,
+                  "combineCost": 0,
+                  "stats": [
+                    0, 1, 3, 99.17647, 165.88234, 2, 3, 1.5130955, 0, 0
+                  ],
+                  "stacks": 3
+                }
+              ]
+            },
+            {
+              "champion": {
+                "id": 145,
+                "alias": "Kaisa",
+                "name": "Kai'Sa",
+                "splashCenteredImg": "cache/game/15.22/champion/Kaisa/splashCentered.jpg",
+                "splashImg": "cache/game/15.22/champion/Kaisa/splash.jpg",
+                "loadingImg": "cache/game/15.22/champion/Kaisa/loading.png",
+                "squareImg": "cache/game/15.22/champion/Kaisa/square.png",
+                "tileImg": "cache/game/15.22/champion/Kaisa/tile.png"
+              },
+              "name": "Beacon#DCN4",
+              "kills": 6,
+              "deaths": 1,
+              "assists": 2,
+              "level": 6,
+              "gold": 89.35804,
+              "totalGold": 4489.3657,
+              "creepScore": 63,
+              "visionScore": 2.9355016,
+              "shutdown": 92.18057,
+              "respawnTimeRemaining": 0,
+              "hasFeatsOfStrength": false,
+              "items": [
+                {
+                  "id": 1055,
+                  "slot": 0,
+                  "displayName": "Doran's Blade",
+                  "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+                  "modifierUrl": null,
+                  "cost": 450,
+                  "count": 1,
+                  "combineCost": 450,
+                  "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 6672,
+                  "slot": 1,
+                  "displayName": "Kraken Slayer",
+                  "assetUrl": "cache/game/15.22/item/item/6672_marksman_t4_behemothslayer.png",
+                  "modifierUrl": null,
+                  "cost": 3000,
+                  "count": 1,
+                  "combineCost": 325,
+                  "stats": [3000, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 2010,
+                  "slot": 2,
+                  "displayName": "Total Biscuit of Everlasting Will",
+                  "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+                  "modifierUrl": null,
+                  "cost": 50,
+                  "count": 1,
+                  "combineCost": 50,
+                  "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1083,
+                  "slot": 3,
+                  "displayName": "Cull",
+                  "assetUrl": "cache/game/15.22/item/item/1083_marksman_t1_cull.png",
+                  "modifierUrl": null,
+                  "cost": 450,
+                  "count": 1,
+                  "combineCost": 450,
+                  "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 99
+                },
+                {
+                  "id": 1052,
+                  "slot": 4,
+                  "displayName": "Amplifying Tome",
+                  "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+                  "modifierUrl": null,
+                  "cost": 400,
+                  "count": 1,
+                  "combineCost": 400,
+                  "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 2422,
+                  "slot": 5,
+                  "displayName": "Slightly Magical Footwear",
+                  "assetUrl": "cache/game/15.22/item/item/2422_class_t1_slightlymagicalboots.png",
+                  "modifierUrl": null,
+                  "cost": 300,
+                  "count": 1,
+                  "combineCost": 300,
+                  "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3340,
+                  "slot": 6,
+                  "displayName": "Stealth Ward",
+                  "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+                  "modifierUrl": null,
+                  "cost": 0,
+                  "count": 1,
+                  "combineCost": 0,
+                  "stats": [0, 0, 3, 99.17647, 182.47058, 2, 0, 0, 0, 0],
+                  "stacks": 3
+                }
+              ]
+            },
+            {
+              "champion": {
+                "id": 53,
+                "alias": "Blitzcrank",
+                "name": "Blitzcrank",
+                "splashCenteredImg": "cache/game/15.22/champion/Blitzcrank/splashCentered.jpg",
+                "splashImg": "cache/game/15.22/champion/Blitzcrank/splash.jpg",
+                "loadingImg": "cache/game/15.22/champion/Blitzcrank/loading.png",
+                "squareImg": "cache/game/15.22/champion/Blitzcrank/square.png",
+                "tileImg": "cache/game/15.22/champion/Blitzcrank/tile.png"
+              },
+              "name": "T1 Gumashusi#vn2",
+              "kills": 1,
+              "deaths": 1,
+              "assists": 7,
+              "level": 6,
+              "gold": 1065.085,
+              "totalGold": 2965.0781,
+              "creepScore": 11,
+              "visionScore": 4.1571016,
+              "shutdown": 0,
+              "respawnTimeRemaining": 0,
+              "hasFeatsOfStrength": false,
+              "items": [
+                {
+                  "id": 3866,
+                  "slot": 0,
+                  "displayName": "Runic Compass",
+                  "assetUrl": "cache/game/15.22/item/item/3866_runiccompass.png",
+                  "modifierUrl": null,
+                  "cost": 400,
+                  "count": 1,
+                  "combineCost": 400,
+                  "stats": [400, 1, 0, 0, 487.5, 1, 3, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3067,
+                  "slot": 1,
+                  "displayName": "Kindlegem",
+                  "assetUrl": "cache/game/15.22/item/item/3067_tank_t1_kindlegem.png",
+                  "modifierUrl": null,
+                  "cost": 800,
+                  "count": 1,
+                  "combineCost": 150,
+                  "stats": [800, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1001,
+                  "slot": 2,
+                  "displayName": "Boots",
+                  "assetUrl": "cache/game/15.22/item/item/1001_class_t1_bootsofspeed.png",
+                  "modifierUrl": null,
+                  "cost": 300,
+                  "count": 1,
+                  "combineCost": 300,
+                  "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 1029,
+                  "slot": 3,
+                  "displayName": "Cloth Armor",
+                  "assetUrl": "cache/game/15.22/item/item/1029_base_t1_clotharmor.png",
+                  "modifierUrl": null,
+                  "cost": 300,
+                  "count": 1,
+                  "combineCost": 300,
+                  "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "cooldown": 0,
+                  "maxCooldown": 0,
+                  "stacks": 0
+                },
+                {
+                  "id": 3340,
+                  "slot": 6,
+                  "displayName": "Stealth Ward",
+                  "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+                  "modifierUrl": null,
+                  "cost": 0,
+                  "count": 1,
+                  "combineCost": 0,
+                  "stats": [
+                    0, 1, 3, 99.17647, 165.88234, 2, 3, 4.1571016, 0, 0
+                  ],
+                  "stacks": 3
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baronPitTimer": {
+      "type": "GRUB",
+      "timeDestroy": 0,
+      "timeAlive": 480,
+      "mapSide": "BaronPit"
+    },
+    "atakhanTimer": {
+      "type": "ATAKHAN_VORACIOUS",
+      "timeDestroy": 0,
+      "timeAlive": 1200,
+      "mapSide": "AtakhanArenaBot"
+    },
+    "dragonPitTimer": {
+      "type": "DRAGON_WATER",
+      "timeDestroy": 0,
+      "timeAlive": 642.7574,
+      "mapSide": "DragonPit"
+    },
+    "inhibitors": [],
+    "goldGraph": null,
+    "sideInfoPage": null,
+    "runes": null,
+    "damageGraph": null
+  },
+  "events": {
+    "player": [
+      {
+        "playerNameAndTagLine": "T1 Gumashusi#vn2",
+        "guid": "5cca132a-9062-4246-a6b7-6de3292ce30f",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 3866,
+            "slot": 0,
+            "displayName": "Runic Compass",
+            "assetUrl": "cache/game/15.22/item/item/3866_runiccompass.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 1, 0, 0, 487.5, 1, 3, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3067,
+            "slot": 1,
+            "displayName": "Kindlegem",
+            "assetUrl": "cache/game/15.22/item/item/3067_tank_t1_kindlegem.png",
+            "modifierUrl": null,
+            "cost": 800,
+            "count": 1,
+            "combineCost": 150,
+            "stats": [800, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1001,
+            "slot": 2,
+            "displayName": "Boots",
+            "assetUrl": "cache/game/15.22/item/item/1001_class_t1_bootsofspeed.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1029,
+            "slot": 3,
+            "displayName": "Cloth Armor",
+            "assetUrl": "cache/game/15.22/item/item/1029_base_t1_clotharmor.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 165.88234, 2, 3, 4.1571016, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0.5,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Beacon#DCN4",
+        "guid": "77c65948-5f84-5551-8d1e-30aac26acfea",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1055,
+            "slot": 0,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 6672,
+            "slot": 1,
+            "displayName": "Kraken Slayer",
+            "assetUrl": "cache/game/15.22/item/item/6672_marksman_t4_behemothslayer.png",
+            "modifierUrl": null,
+            "cost": 3000,
+            "count": 1,
+            "combineCost": 325,
+            "stats": [3000, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2010,
+            "slot": 2,
+            "displayName": "Total Biscuit of Everlasting Will",
+            "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1083,
+            "slot": 3,
+            "displayName": "Cull",
+            "assetUrl": "cache/game/15.22/item/item/1083_marksman_t1_cull.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 99
+          },
+          {
+            "id": 1052,
+            "slot": 4,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2422,
+            "slot": 5,
+            "displayName": "Slightly Magical Footwear",
+            "assetUrl": "cache/game/15.22/item/item/2422_class_t1_slightlymagicalboots.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 3, 99.17647, 182.47058, 2, 0, 0, 0, 0],
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Vipers#2606",
+        "guid": "6d0b57ae-31b4-4cad-b379-fa6aed78e13b",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1056,
+            "slot": 0,
+            "displayName": "Doran's Ring",
+            "assetUrl": "cache/game/15.22/item/item/1056_mage_t1_doransring.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2003,
+            "slot": 1,
+            "displayName": "Health Potion",
+            "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3802,
+            "slot": 2,
+            "displayName": "Lost Chapter",
+            "assetUrl": "cache/game/15.22/item/item/3802_mage_tier2_lostchapter.png",
+            "modifierUrl": null,
+            "cost": 1200,
+            "count": 1,
+            "combineCost": 250,
+            "stats": [1200, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1052,
+            "slot": 3,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2010,
+            "slot": 5,
+            "displayName": "Total Biscuit of Everlasting Will",
+            "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 165.88234, 2, 3, 1.5130955, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "phuxtrohhhg#57206",
+        "guid": "b6e72e30-c338-4c25-8b43-d9cb63de7de8",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1101,
+            "slot": 0,
+            "displayName": "Scorchclaw Pup",
+            "assetUrl": "cache/game/15.22/item/item/1101_jungle_t1_scorchclawpup.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 22
+          },
+          {
+            "id": 3133,
+            "slot": 1,
+            "displayName": "Caulfield's Warhammer",
+            "assetUrl": "cache/game/15.22/item/item/3133_fighter_t2_caulfieldswarhammer.png",
+            "modifierUrl": null,
+            "cost": 1050,
+            "count": 1,
+            "combineCost": 100,
+            "stats": [1050, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 165.88234, 2, 3, 6.196248, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "WhTe#vn2",
+        "guid": "a2fb98c6-0f56-57dd-943e-7431bb50a6ba",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1055,
+            "slot": 0,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3077,
+            "slot": 1,
+            "displayName": "Tiamat",
+            "assetUrl": "cache/game/15.22/item/item/3077_fighter_t2_tiamat.png",
+            "modifierUrl": null,
+            "cost": 1200,
+            "count": 1,
+            "combineCost": 500,
+            "stats": [1200, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2003,
+            "slot": 2,
+            "displayName": "Health Potion",
+            "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1036,
+            "slot": 3,
+            "displayName": "Long Sword",
+            "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+            "modifierUrl": null,
+            "cost": 350,
+            "count": 1,
+            "combineCost": 350,
+            "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1028,
+            "slot": 4,
+            "displayName": "Ruby Crystal",
+            "assetUrl": "cache/game/15.22/item/item/1028_base_t1_rubycrystal.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 182.47058, 2, 3, 1.5036601, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Quang Tuyết#vn2",
+        "guid": "5abae281-12d6-4a8f-9e70-23b749e997ce",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 3866,
+            "slot": 0,
+            "displayName": "Runic Compass",
+            "assetUrl": "cache/game/15.22/item/item/3866_runiccompass.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 2, 0, 0, 489.5, 2, 3, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0.5,
+            "stacks": 0
+          },
+          {
+            "id": 1001,
+            "slot": 2,
+            "displayName": "Boots",
+            "assetUrl": "cache/game/15.22/item/item/1001_class_t1_bootsofspeed.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1052,
+            "slot": 3,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1052,
+            "slot": 4,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1029,
+            "slot": 5,
+            "displayName": "Cloth Armor",
+            "assetUrl": "cache/game/15.22/item/item/1029_base_t1_clotharmor.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 2, 3, 99.17647, 182.47058, 2, 3, 3.155548, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Mỳ Kaisa Tế#1010",
+        "guid": "f7d6d911-f8e1-4f39-8172-c44c0002524c",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 2010,
+            "slot": 0,
+            "displayName": "Total Biscuit of Everlasting Will",
+            "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3144,
+            "slot": 1,
+            "displayName": "Scout's Slingshot",
+            "assetUrl": "cache/game/15.22/item/item/3144_scoutslingshot.png",
+            "modifierUrl": null,
+            "cost": 600,
+            "count": 1,
+            "combineCost": 100,
+            "stats": [600, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 40,
+            "stacks": 0
+          },
+          {
+            "id": 1036,
+            "slot": 2,
+            "displayName": "Long Sword",
+            "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+            "modifierUrl": null,
+            "cost": 350,
+            "count": 1,
+            "combineCost": 350,
+            "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1055,
+            "slot": 3,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 3, 99.17647, 182.47058, 2, 3, 3.069966, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "TrùmCuối#6504",
+        "guid": "0c7b7294-051c-4751-a4b4-dedf2e7415de",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1055,
+            "slot": 0,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3006,
+            "slot": 1,
+            "displayName": "Berserker's Greaves",
+            "assetUrl": "cache/game/15.22/item/item/3006_class_t2_berserkersgreaves.png",
+            "modifierUrl": null,
+            "cost": 1100,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [1100, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1036,
+            "slot": 2,
+            "displayName": "Long Sword",
+            "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+            "modifierUrl": null,
+            "cost": 350,
+            "count": 1,
+            "combineCost": 350,
+            "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1042,
+            "slot": 3,
+            "displayName": "Dagger",
+            "assetUrl": "cache/game/15.22/item/item/1042_base_t1_dagger.png",
+            "modifierUrl": null,
+            "cost": 250,
+            "count": 1,
+            "combineCost": 250,
+            "stats": [250, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 3, 99.17647, 182.47058, 2, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "1012888888999999#12999",
+        "guid": "c19f3266-1816-4454-9811-3c61d54a12cf",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1102,
+            "slot": 0,
+            "displayName": "Gustwalker Hatchling",
+            "assetUrl": "cache/game/15.22/item/item/1102_jungle_t1_gustwalkerhatchling.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 23
+          },
+          {
+            "id": 1026,
+            "slot": 1,
+            "displayName": "Blasting Wand",
+            "assetUrl": "cache/game/15.22/item/item/1026_mage_t1_blastingwand.png",
+            "modifierUrl": null,
+            "cost": 850,
+            "count": 1,
+            "combineCost": 850,
+            "stats": [850, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3113,
+            "slot": 2,
+            "displayName": "Aether Wisp",
+            "assetUrl": "cache/game/15.22/item/item/3113_mage_t2_aetherwisp.png",
+            "modifierUrl": null,
+            "cost": 900,
+            "count": 1,
+            "combineCost": 500,
+            "stats": [900, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2022,
+            "slot": 3,
+            "displayName": "Glowing Mote",
+            "assetUrl": "cache/game/15.22/item/item/2022_glowingmote.png",
+            "modifierUrl": null,
+            "cost": 250,
+            "count": 1,
+            "combineCost": 250,
+            "stats": [250, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2055,
+            "slot": 4,
+            "displayName": "Control Ward",
+            "assetUrl": "cache/game/15.22/item/item/2055_class_t1_controlward.png",
+            "modifierUrl": null,
+            "cost": 75,
+            "count": 1,
+            "combineCost": 75,
+            "stats": [75, 0, 1, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 1
+          },
+          {
+            "id": 3364,
+            "slot": 6,
+            "displayName": "Oracle Lens",
+            "assetUrl": "cache/game/15.22/item/item/3364_class_t1_oracleslens.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 114.7978, 0, 110.661766, 2, 0, 0, 630, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 114.7978
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "ZinC1012#4713",
+        "guid": "eab24b77-7065-4ef6-91c4-f1c63f2483e7",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 2003,
+            "slot": 0,
+            "displayName": "Health Potion",
+            "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1054,
+            "slot": 1,
+            "displayName": "Doran's Shield",
+            "assetUrl": "cache/game/15.22/item/item/1054_tank_t1_doransshield.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3801,
+            "slot": 2,
+            "displayName": "Crystalline Bracer",
+            "assetUrl": "cache/game/15.22/item/item/3801_tank_t2_crystallinebracer.png",
+            "modifierUrl": null,
+            "cost": 800,
+            "count": 1,
+            "combineCost": 100,
+            "stats": [800, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3076,
+            "slot": 3,
+            "displayName": "Bramble Vest",
+            "assetUrl": "cache/game/15.22/item/item/3076_tank_t2_bramblevest.png",
+            "modifierUrl": null,
+            "cost": 800,
+            "count": 1,
+            "combineCost": 200,
+            "stats": [800, 51.433716, 29.014761, 17.38404, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 29.014761
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 3, 99.17647, 182.47058, 2, 3, 3.0811217, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "T1 Gumashusi#vn2",
+        "guid": "5cca132a-9062-4246-a6b7-6de3292ce30f",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 3866,
+            "slot": 0,
+            "displayName": "Runic Compass",
+            "assetUrl": "cache/game/15.22/item/item/3866_runiccompass.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 1, 0, 0, 487.5, 1, 3, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3067,
+            "slot": 1,
+            "displayName": "Kindlegem",
+            "assetUrl": "cache/game/15.22/item/item/3067_tank_t1_kindlegem.png",
+            "modifierUrl": null,
+            "cost": 800,
+            "count": 1,
+            "combineCost": 150,
+            "stats": [800, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1001,
+            "slot": 2,
+            "displayName": "Boots",
+            "assetUrl": "cache/game/15.22/item/item/1001_class_t1_bootsofspeed.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1029,
+            "slot": 3,
+            "displayName": "Cloth Armor",
+            "assetUrl": "cache/game/15.22/item/item/1029_base_t1_clotharmor.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 165.88234, 2, 3, 4.1571016, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0.5,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Beacon#DCN4",
+        "guid": "77c65948-5f84-5551-8d1e-30aac26acfea",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1055,
+            "slot": 0,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 6672,
+            "slot": 1,
+            "displayName": "Kraken Slayer",
+            "assetUrl": "cache/game/15.22/item/item/6672_marksman_t4_behemothslayer.png",
+            "modifierUrl": null,
+            "cost": 3000,
+            "count": 1,
+            "combineCost": 325,
+            "stats": [3000, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2010,
+            "slot": 2,
+            "displayName": "Total Biscuit of Everlasting Will",
+            "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1083,
+            "slot": 3,
+            "displayName": "Cull",
+            "assetUrl": "cache/game/15.22/item/item/1083_marksman_t1_cull.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 99
+          },
+          {
+            "id": 1052,
+            "slot": 4,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2422,
+            "slot": 5,
+            "displayName": "Slightly Magical Footwear",
+            "assetUrl": "cache/game/15.22/item/item/2422_class_t1_slightlymagicalboots.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 3, 99.17647, 182.47058, 2, 0, 0, 0, 0],
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Vipers#2606",
+        "guid": "6d0b57ae-31b4-4cad-b379-fa6aed78e13b",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1056,
+            "slot": 0,
+            "displayName": "Doran's Ring",
+            "assetUrl": "cache/game/15.22/item/item/1056_mage_t1_doransring.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2003,
+            "slot": 1,
+            "displayName": "Health Potion",
+            "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3802,
+            "slot": 2,
+            "displayName": "Lost Chapter",
+            "assetUrl": "cache/game/15.22/item/item/3802_mage_tier2_lostchapter.png",
+            "modifierUrl": null,
+            "cost": 1200,
+            "count": 1,
+            "combineCost": 250,
+            "stats": [1200, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1052,
+            "slot": 3,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2010,
+            "slot": 5,
+            "displayName": "Total Biscuit of Everlasting Will",
+            "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 165.88234, 2, 3, 1.5130955, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "phuxtrohhhg#57206",
+        "guid": "b6e72e30-c338-4c25-8b43-d9cb63de7de8",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1101,
+            "slot": 0,
+            "displayName": "Scorchclaw Pup",
+            "assetUrl": "cache/game/15.22/item/item/1101_jungle_t1_scorchclawpup.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 22
+          },
+          {
+            "id": 3133,
+            "slot": 1,
+            "displayName": "Caulfield's Warhammer",
+            "assetUrl": "cache/game/15.22/item/item/3133_fighter_t2_caulfieldswarhammer.png",
+            "modifierUrl": null,
+            "cost": 1050,
+            "count": 1,
+            "combineCost": 100,
+            "stats": [1050, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 165.88234, 2, 3, 6.196248, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "WhTe#vn2",
+        "guid": "a2fb98c6-0f56-57dd-943e-7431bb50a6ba",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1055,
+            "slot": 0,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3077,
+            "slot": 1,
+            "displayName": "Tiamat",
+            "assetUrl": "cache/game/15.22/item/item/3077_fighter_t2_tiamat.png",
+            "modifierUrl": null,
+            "cost": 1200,
+            "count": 1,
+            "combineCost": 500,
+            "stats": [1200, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2003,
+            "slot": 2,
+            "displayName": "Health Potion",
+            "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1036,
+            "slot": 3,
+            "displayName": "Long Sword",
+            "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+            "modifierUrl": null,
+            "cost": 350,
+            "count": 1,
+            "combineCost": 350,
+            "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1028,
+            "slot": 4,
+            "displayName": "Ruby Crystal",
+            "assetUrl": "cache/game/15.22/item/item/1028_base_t1_rubycrystal.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 182.47058, 2, 3, 1.5036601, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Quang Tuyết#vn2",
+        "guid": "5abae281-12d6-4a8f-9e70-23b749e997ce",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 3866,
+            "slot": 0,
+            "displayName": "Runic Compass",
+            "assetUrl": "cache/game/15.22/item/item/3866_runiccompass.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 2, 0, 0, 489.5, 2, 3, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0.5,
+            "stacks": 0
+          },
+          {
+            "id": 1001,
+            "slot": 2,
+            "displayName": "Boots",
+            "assetUrl": "cache/game/15.22/item/item/1001_class_t1_bootsofspeed.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1052,
+            "slot": 3,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1052,
+            "slot": 4,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1029,
+            "slot": 5,
+            "displayName": "Cloth Armor",
+            "assetUrl": "cache/game/15.22/item/item/1029_base_t1_clotharmor.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 2, 3, 99.17647, 182.47058, 2, 3, 3.155548, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Mỳ Kaisa Tế#1010",
+        "guid": "f7d6d911-f8e1-4f39-8172-c44c0002524c",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 2010,
+            "slot": 0,
+            "displayName": "Total Biscuit of Everlasting Will",
+            "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3144,
+            "slot": 1,
+            "displayName": "Scout's Slingshot",
+            "assetUrl": "cache/game/15.22/item/item/3144_scoutslingshot.png",
+            "modifierUrl": null,
+            "cost": 600,
+            "count": 1,
+            "combineCost": 100,
+            "stats": [600, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 40,
+            "stacks": 0
+          },
+          {
+            "id": 1036,
+            "slot": 2,
+            "displayName": "Long Sword",
+            "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+            "modifierUrl": null,
+            "cost": 350,
+            "count": 1,
+            "combineCost": 350,
+            "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1055,
+            "slot": 3,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 3, 99.17647, 182.47058, 2, 3, 3.069966, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "TrùmCuối#6504",
+        "guid": "0c7b7294-051c-4751-a4b4-dedf2e7415de",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1055,
+            "slot": 0,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3006,
+            "slot": 1,
+            "displayName": "Berserker's Greaves",
+            "assetUrl": "cache/game/15.22/item/item/3006_class_t2_berserkersgreaves.png",
+            "modifierUrl": null,
+            "cost": 1100,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [1100, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1036,
+            "slot": 2,
+            "displayName": "Long Sword",
+            "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+            "modifierUrl": null,
+            "cost": 350,
+            "count": 1,
+            "combineCost": 350,
+            "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1042,
+            "slot": 3,
+            "displayName": "Dagger",
+            "assetUrl": "cache/game/15.22/item/item/1042_base_t1_dagger.png",
+            "modifierUrl": null,
+            "cost": 250,
+            "count": 1,
+            "combineCost": 250,
+            "stats": [250, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 182.47058, 2, 3, 3.8720148, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "1012888888999999#12999",
+        "guid": "c19f3266-1816-4454-9811-3c61d54a12cf",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1102,
+            "slot": 0,
+            "displayName": "Gustwalker Hatchling",
+            "assetUrl": "cache/game/15.22/item/item/1102_jungle_t1_gustwalkerhatchling.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 23
+          },
+          {
+            "id": 1026,
+            "slot": 1,
+            "displayName": "Blasting Wand",
+            "assetUrl": "cache/game/15.22/item/item/1026_mage_t1_blastingwand.png",
+            "modifierUrl": null,
+            "cost": 850,
+            "count": 1,
+            "combineCost": 850,
+            "stats": [850, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3113,
+            "slot": 2,
+            "displayName": "Aether Wisp",
+            "assetUrl": "cache/game/15.22/item/item/3113_mage_t2_aetherwisp.png",
+            "modifierUrl": null,
+            "cost": 900,
+            "count": 1,
+            "combineCost": 500,
+            "stats": [900, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2022,
+            "slot": 3,
+            "displayName": "Glowing Mote",
+            "assetUrl": "cache/game/15.22/item/item/2022_glowingmote.png",
+            "modifierUrl": null,
+            "cost": 250,
+            "count": 1,
+            "combineCost": 250,
+            "stats": [250, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2055,
+            "slot": 4,
+            "displayName": "Control Ward",
+            "assetUrl": "cache/game/15.22/item/item/2055_class_t1_controlward.png",
+            "modifierUrl": null,
+            "cost": 75,
+            "count": 1,
+            "combineCost": 75,
+            "stats": [75, 0, 1, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 1
+          },
+          {
+            "id": 3364,
+            "slot": 6,
+            "displayName": "Oracle Lens",
+            "assetUrl": "cache/game/15.22/item/item/3364_class_t1_oracleslens.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 114.7978, 0, 110.661766, 2, 0, 0, 630, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 114.7978
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "ZinC1012#4713",
+        "guid": "eab24b77-7065-4ef6-91c4-f1c63f2483e7",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 2003,
+            "slot": 0,
+            "displayName": "Health Potion",
+            "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1054,
+            "slot": 1,
+            "displayName": "Doran's Shield",
+            "assetUrl": "cache/game/15.22/item/item/1054_tank_t1_doransshield.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3801,
+            "slot": 2,
+            "displayName": "Crystalline Bracer",
+            "assetUrl": "cache/game/15.22/item/item/3801_tank_t2_crystallinebracer.png",
+            "modifierUrl": null,
+            "cost": 800,
+            "count": 1,
+            "combineCost": 100,
+            "stats": [800, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3076,
+            "slot": 3,
+            "displayName": "Bramble Vest",
+            "assetUrl": "cache/game/15.22/item/item/3076_tank_t2_bramblevest.png",
+            "modifierUrl": null,
+            "cost": 800,
+            "count": 1,
+            "combineCost": 200,
+            "stats": [800, 51.433716, 29.014761, 17.38404, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 29.014761
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 3, 99.17647, 182.47058, 2, 3, 3.0811217, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "T1 Gumashusi#vn2",
+        "guid": "5cca132a-9062-4246-a6b7-6de3292ce30f",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 3866,
+            "slot": 0,
+            "displayName": "Runic Compass",
+            "assetUrl": "cache/game/15.22/item/item/3866_runiccompass.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 1, 0, 0, 487.5, 1, 3, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3067,
+            "slot": 1,
+            "displayName": "Kindlegem",
+            "assetUrl": "cache/game/15.22/item/item/3067_tank_t1_kindlegem.png",
+            "modifierUrl": null,
+            "cost": 800,
+            "count": 1,
+            "combineCost": 150,
+            "stats": [800, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1001,
+            "slot": 2,
+            "displayName": "Boots",
+            "assetUrl": "cache/game/15.22/item/item/1001_class_t1_bootsofspeed.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1029,
+            "slot": 3,
+            "displayName": "Cloth Armor",
+            "assetUrl": "cache/game/15.22/item/item/1029_base_t1_clotharmor.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 165.88234, 2, 3, 4.1571016, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0.5,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Beacon#DCN4",
+        "guid": "77c65948-5f84-5551-8d1e-30aac26acfea",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1055,
+            "slot": 0,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 6672,
+            "slot": 1,
+            "displayName": "Kraken Slayer",
+            "assetUrl": "cache/game/15.22/item/item/6672_marksman_t4_behemothslayer.png",
+            "modifierUrl": null,
+            "cost": 3000,
+            "count": 1,
+            "combineCost": 325,
+            "stats": [3000, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2010,
+            "slot": 2,
+            "displayName": "Total Biscuit of Everlasting Will",
+            "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1083,
+            "slot": 3,
+            "displayName": "Cull",
+            "assetUrl": "cache/game/15.22/item/item/1083_marksman_t1_cull.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 99
+          },
+          {
+            "id": 1052,
+            "slot": 4,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2422,
+            "slot": 5,
+            "displayName": "Slightly Magical Footwear",
+            "assetUrl": "cache/game/15.22/item/item/2422_class_t1_slightlymagicalboots.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 3, 99.17647, 182.47058, 2, 0, 0, 0, 0],
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Vipers#2606",
+        "guid": "6d0b57ae-31b4-4cad-b379-fa6aed78e13b",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1056,
+            "slot": 0,
+            "displayName": "Doran's Ring",
+            "assetUrl": "cache/game/15.22/item/item/1056_mage_t1_doransring.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2003,
+            "slot": 1,
+            "displayName": "Health Potion",
+            "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3802,
+            "slot": 2,
+            "displayName": "Lost Chapter",
+            "assetUrl": "cache/game/15.22/item/item/3802_mage_tier2_lostchapter.png",
+            "modifierUrl": null,
+            "cost": 1200,
+            "count": 1,
+            "combineCost": 250,
+            "stats": [1200, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1052,
+            "slot": 3,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2010,
+            "slot": 5,
+            "displayName": "Total Biscuit of Everlasting Will",
+            "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 165.88234, 2, 3, 1.5130955, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "phuxtrohhhg#57206",
+        "guid": "b6e72e30-c338-4c25-8b43-d9cb63de7de8",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1101,
+            "slot": 0,
+            "displayName": "Scorchclaw Pup",
+            "assetUrl": "cache/game/15.22/item/item/1101_jungle_t1_scorchclawpup.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 22
+          },
+          {
+            "id": 3133,
+            "slot": 1,
+            "displayName": "Caulfield's Warhammer",
+            "assetUrl": "cache/game/15.22/item/item/3133_fighter_t2_caulfieldswarhammer.png",
+            "modifierUrl": null,
+            "cost": 1050,
+            "count": 1,
+            "combineCost": 100,
+            "stats": [1050, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 165.88234, 2, 3, 6.196248, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "WhTe#vn2",
+        "guid": "a2fb98c6-0f56-57dd-943e-7431bb50a6ba",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1055,
+            "slot": 0,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3077,
+            "slot": 1,
+            "displayName": "Tiamat",
+            "assetUrl": "cache/game/15.22/item/item/3077_fighter_t2_tiamat.png",
+            "modifierUrl": null,
+            "cost": 1200,
+            "count": 1,
+            "combineCost": 500,
+            "stats": [1200, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2003,
+            "slot": 2,
+            "displayName": "Health Potion",
+            "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1036,
+            "slot": 3,
+            "displayName": "Long Sword",
+            "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+            "modifierUrl": null,
+            "cost": 350,
+            "count": 1,
+            "combineCost": 350,
+            "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1028,
+            "slot": 4,
+            "displayName": "Ruby Crystal",
+            "assetUrl": "cache/game/15.22/item/item/1028_base_t1_rubycrystal.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 182.47058, 2, 3, 1.5036601, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Quang Tuyết#vn2",
+        "guid": "5abae281-12d6-4a8f-9e70-23b749e997ce",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 3866,
+            "slot": 0,
+            "displayName": "Runic Compass",
+            "assetUrl": "cache/game/15.22/item/item/3866_runiccompass.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 2, 0, 0, 489.5, 2, 3, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0.5,
+            "stacks": 0
+          },
+          {
+            "id": 1001,
+            "slot": 2,
+            "displayName": "Boots",
+            "assetUrl": "cache/game/15.22/item/item/1001_class_t1_bootsofspeed.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1052,
+            "slot": 3,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1052,
+            "slot": 4,
+            "displayName": "Amplifying Tome",
+            "assetUrl": "cache/game/15.22/item/item/1052_mage_t2_amptome.png",
+            "modifierUrl": null,
+            "cost": 400,
+            "count": 1,
+            "combineCost": 400,
+            "stats": [400, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1029,
+            "slot": 5,
+            "displayName": "Cloth Armor",
+            "assetUrl": "cache/game/15.22/item/item/1029_base_t1_clotharmor.png",
+            "modifierUrl": null,
+            "cost": 300,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [300, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 2, 3, 99.17647, 182.47058, 2, 3, 3.155548, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "Mỳ Kaisa Tế#1010",
+        "guid": "f7d6d911-f8e1-4f39-8172-c44c0002524c",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 2010,
+            "slot": 0,
+            "displayName": "Total Biscuit of Everlasting Will",
+            "assetUrl": "cache/game/15.22/item/item/2010_class_t1_totalbiscuitofeverlastingwill.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3144,
+            "slot": 1,
+            "displayName": "Scout's Slingshot",
+            "assetUrl": "cache/game/15.22/item/item/3144_scoutslingshot.png",
+            "modifierUrl": null,
+            "cost": 600,
+            "count": 1,
+            "combineCost": 100,
+            "stats": [600, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 40,
+            "stacks": 0
+          },
+          {
+            "id": 1036,
+            "slot": 2,
+            "displayName": "Long Sword",
+            "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+            "modifierUrl": null,
+            "cost": 350,
+            "count": 1,
+            "combineCost": 350,
+            "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1055,
+            "slot": 3,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 3, 99.17647, 182.47058, 2, 3, 3.069966, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "TrùmCuối#6504",
+        "guid": "0c7b7294-051c-4751-a4b4-dedf2e7415de",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1055,
+            "slot": 0,
+            "displayName": "Doran's Blade",
+            "assetUrl": "cache/game/15.22/item/item/1055_marksman_t1_doransblade.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3006,
+            "slot": 1,
+            "displayName": "Berserker's Greaves",
+            "assetUrl": "cache/game/15.22/item/item/3006_class_t2_berserkersgreaves.png",
+            "modifierUrl": null,
+            "cost": 1100,
+            "count": 1,
+            "combineCost": 300,
+            "stats": [1100, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1036,
+            "slot": 2,
+            "displayName": "Long Sword",
+            "assetUrl": "cache/game/15.22/item/item/1036_class_t1_longsword.png",
+            "modifierUrl": null,
+            "cost": 350,
+            "count": 1,
+            "combineCost": 350,
+            "stats": [350, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1042,
+            "slot": 3,
+            "displayName": "Dagger",
+            "assetUrl": "cache/game/15.22/item/item/1042_base_t1_dagger.png",
+            "modifierUrl": null,
+            "cost": 250,
+            "count": 1,
+            "combineCost": 250,
+            "stats": [250, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 1, 3, 99.17647, 182.47058, 2, 3, 3.8720148, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "1012888888999999#12999",
+        "guid": "c19f3266-1816-4454-9811-3c61d54a12cf",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 1102,
+            "slot": 0,
+            "displayName": "Gustwalker Hatchling",
+            "assetUrl": "cache/game/15.22/item/item/1102_jungle_t1_gustwalkerhatchling.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 23
+          },
+          {
+            "id": 1026,
+            "slot": 1,
+            "displayName": "Blasting Wand",
+            "assetUrl": "cache/game/15.22/item/item/1026_mage_t1_blastingwand.png",
+            "modifierUrl": null,
+            "cost": 850,
+            "count": 1,
+            "combineCost": 850,
+            "stats": [850, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3113,
+            "slot": 2,
+            "displayName": "Aether Wisp",
+            "assetUrl": "cache/game/15.22/item/item/3113_mage_t2_aetherwisp.png",
+            "modifierUrl": null,
+            "cost": 900,
+            "count": 1,
+            "combineCost": 500,
+            "stats": [900, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2022,
+            "slot": 3,
+            "displayName": "Glowing Mote",
+            "assetUrl": "cache/game/15.22/item/item/2022_glowingmote.png",
+            "modifierUrl": null,
+            "cost": 250,
+            "count": 1,
+            "combineCost": 250,
+            "stats": [250, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 2055,
+            "slot": 4,
+            "displayName": "Control Ward",
+            "assetUrl": "cache/game/15.22/item/item/2055_class_t1_controlward.png",
+            "modifierUrl": null,
+            "cost": 75,
+            "count": 1,
+            "combineCost": 75,
+            "stats": [75, 0, 1, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 1
+          },
+          {
+            "id": 3364,
+            "slot": 6,
+            "displayName": "Oracle Lens",
+            "assetUrl": "cache/game/15.22/item/item/3364_class_t1_oracleslens.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 114.7978, 0, 110.661766, 2, 0, 0, 630, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 114.7978
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      },
+      {
+        "playerNameAndTagLine": "ZinC1012#4713",
+        "guid": "eab24b77-7065-4ef6-91c4-f1c63f2483e7",
+        "boughtItems": null,
+        "soldOrConsumedItems": [
+          {
+            "id": 2003,
+            "slot": 0,
+            "displayName": "Health Potion",
+            "assetUrl": "cache/game/15.22/item/item/2003_class_t1_healthpotion.png",
+            "modifierUrl": null,
+            "cost": 50,
+            "count": 1,
+            "combineCost": 50,
+            "stats": [50, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 1054,
+            "slot": 1,
+            "displayName": "Doran's Shield",
+            "assetUrl": "cache/game/15.22/item/item/1054_tank_t1_doransshield.png",
+            "modifierUrl": null,
+            "cost": 450,
+            "count": 1,
+            "combineCost": 450,
+            "stats": [450, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3801,
+            "slot": 2,
+            "displayName": "Crystalline Bracer",
+            "assetUrl": "cache/game/15.22/item/item/3801_tank_t2_crystallinebracer.png",
+            "modifierUrl": null,
+            "cost": 800,
+            "count": 1,
+            "combineCost": 100,
+            "stats": [800, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 0
+          },
+          {
+            "id": 3076,
+            "slot": 3,
+            "displayName": "Bramble Vest",
+            "assetUrl": "cache/game/15.22/item/item/3076_tank_t2_bramblevest.png",
+            "modifierUrl": null,
+            "cost": 800,
+            "count": 1,
+            "combineCost": 200,
+            "stats": [800, 51.433716, 29.014761, 17.38404, 0, 0, 0, 0, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 29.014761
+          },
+          {
+            "id": 3340,
+            "slot": 6,
+            "displayName": "Stealth Ward",
+            "assetUrl": "cache/game/15.22/item/item/3340_class_t1_wardingtotem.png",
+            "modifierUrl": null,
+            "cost": 0,
+            "count": 1,
+            "combineCost": 0,
+            "stats": [0, 0, 3, 99.17647, 182.47058, 2, 3, 3.0811217, 0, 0],
+            "cooldown": 0,
+            "maxCooldown": 0,
+            "stacks": 3
+          }
+        ],
+        "levelUp": null,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0
+      }
+    ],
+    "team": [
+      {
+        "teamId": 2,
+        "platesTaken": 0,
+        "turretsTaken": 0,
+        "inhibitorsTaken": 0,
+        "bloodPetalsCollected": 0
+      },
+      {
+        "teamId": 1,
+        "platesTaken": 0,
+        "turretsTaken": 0,
+        "inhibitorsTaken": 0,
+        "bloodPetalsCollected": 0
+      }
+    ],
+    "objective": null,
+    "firstTower": null,
+    "platesTaken": null,
+    "announcements": null,
+    "killFeed": null
+  }
+}

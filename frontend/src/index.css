@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@tailwind utilities;
+@plugin "daisyui" {
+  themes: false;
+}
+
+/* Force page background transparent so OBS/browser-source can composite HUD over game */
+html,
+body,
+#root {
+  background: transparent !important;
+}
+
+/* Ensure any default body background from other styles don't override transparency */
+body {
+  background-color: transparent !important;
+}
